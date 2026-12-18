@@ -7,7 +7,7 @@ notebooks cover.
 ## What cannot be rerun from this folder
 
 - Learning at paper size, and every test that starts from a learned connectivity (the learned weights `open_<tag>.pt`, about 1 GB each, are
-  not deposited). The commands are in RECIPES.md.
+  deposited only for the three networks of Figure 2, L15hex_s21, L15hex_s31 and L15bandR_s21, in the data deposit). The commands are in RECIPES.md.
 - The pushed clouds of the 60 networks, the topology files of 15 of the band networks (`topo_L15bandR_s26` to `s40`, `sweep_band15_*`) and the
   intermediate files of the Table S4 chain. The finished `tableS4_topology_all.csv` is deposited. `analysis/table_s4/compile_tableS4.py` stops
   with a message because of the missing files; `make_tableS4_extended.py` needs two of its input files (`topo_sweep_mini.jsonl`,

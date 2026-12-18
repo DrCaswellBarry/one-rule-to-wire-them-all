@@ -5,6 +5,8 @@ copy made for deposit; it holds only what the paper needs.
 
 Licence: to be chosen by the author.
 
+Deposits: code, 10.5281/zenodo.25379232; large data files and learned weights, 10.5281/zenodo.25379234.
+
 Contact: Caswell Barry (caswell.barry@ucl.ac.uk).
 
 The paper declares the use of generative AI in writing and running the code (see its declaration of generative AI use).
@@ -120,10 +122,11 @@ listed at the end of MANIFEST.md.
 Files in `out/` are read in preference to the deposited records of the same name (`paths.rec()`), so a file that a run writes there
 replaces the deposited one in later runs. Empty `out/` to go back to the deposited records.
 
-Not deposited: the learned weights (`open_<tag>.pt`, about 1 GB each) and the per-run snapshots. They are written to `OPEN_CACHE` by
-`experiments/open_learn.py`. Everything that tests a learned connectivity (`open_test.py`, `open_drive2d.py`, `open_place.py`,
+The learned weights (`open_<tag>.pt`, about 1 GB each) are deposited only for the three networks of Figure 2 (`open_L15hex_s21.pt`,
+`open_L15hex_s31.pt`, `open_L15bandR_s21.pt`, in the data deposit); the others, and the per-run snapshots, are not. They are written to
+`OPEN_CACHE` by `experiments/open_learn.py`. Everything that tests a learned connectivity (`open_test.py`, `open_drive2d.py`, `open_place.py`,
 `settle_push.py`, `drive_pushmap_batch.py`, `drive_hd_batch.py`, `open_maps.py`, `open_ringmaps.py`) starts from those weights, so
-none of it can be rerun from this folder without first repeating the learning (RECIPES.md, the learning commands).
+none of it can be rerun from this folder, except for those three networks, without first repeating the learning (RECIPES.md, the learning commands).
 
 `data/published/` holds values read off published figures (Heys et al. 2014, Figure 4 and its supplement; Gu et al. 2018, Figures 4 and
 S3, S4) as CSV files with a provenance file for each. The figures and PDFs they were read from are not included.
