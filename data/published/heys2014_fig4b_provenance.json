@@ -1,0 +1,346 @@
+{
+  "figure": "Heys, Rangarajan & Dombeck 2014, Neuron 84:1079-1090, Figure 4B",
+  "file": "Heys The Functional Micro-organization of Grid Cells Revealed by.pdf",
+  "pdf_path": "Heys The Functional Micro-organization of Grid Cells Revealed by.pdf",
+  "pdf_page_1based": 6,
+  "journal_page": 1084,
+  "panel": "4B",
+  "vector_source": {
+    "file": "Heys (2014) SI.pdf",
+    "pdf_path": "Heys (2014) SI.pdf",
+    "pdf_page_1based": 6,
+    "si_printed_page": 5,
+    "panels": "Figure S4A (grid-cell + non-grid curves, vector) and S4B (bars, vector)"
+  },
+  "error_statistic_note": "the 4B legend and the SI S4A legend both say the light gray band is SEM, whereas Methods p.1088 says all figure data are mean +- SD except Figs 4C, S2C, S4B (SEM). The legend reading (SEM) is the plausible one: a band half-width of ~0.03 around correlations whose pair-to-pair spread is of order 0.3 requires n of order 100 pairs per window.",
+  "legend_text_summary": "mean pairwise correlation of mean track firing patterns vs distance between grid-cell pairs, all 16 imaging fields; thick dark line = 30-um moving average with light bands (SEM per legend); thin dark line = 10-um bins; red = shuffled data",
+  "raster_method": {
+    "description": "Figure 4 is a single embedded JPEG (xref 108, 2043x803 px, 300 dpi native). Extracted losslessly from the PDF (no resampling); digitised on the native pixels. Rendering the page at 600 dpi would only interpolate this 300-dpi bitmap, so no extra information is gained.",
+    "axes": "inner tick marks of the drawn axes located by darkness-weighted centroids; x=0 sits on the y-axis line",
+    "thick_black_line": "dark pixels (gray<55, neutral) -> 3x3 binary opening removes the thin binned line -> column-wise run tracking with continuity -> centroid per column, linear interpolation to integer um; 233 of 241 integer-um positions recovered, the others are hidden under the red shuffle band and are omitted (not interpolated)",
+    "raster_thick_line_missing_um": [
+      80,
+      81,
+      82,
+      85,
+      86,
+      197,
+      206,
+      226
+    ],
+    "shuffle": "red-ness (R - max(G,B) > 60) per column, centre of the thick red/orange band (+-8 px around the column median) by redness-weighted centroid; thin red binned line not digitised",
+    "not_digitised_from_raster": "the 10-um thin black line and the SEM band: both are exactly available from the vector SI S4A (series *_vector_SI_S4A); the raster band is drawn as 1-um error bars with +-3.2 um wide caps, so a raster envelope would be biased outwards"
+  },
+  "calibration": {
+    "x_ticks_px": [
+      880.8586,
+      973.6699,
+      1066.3152,
+      1159.025,
+      1252.1498,
+      1344.805
+    ],
+    "x_ticks_um": [
+      0,
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "y_ticks_px": [
+      248.1271,
+      320.306,
+      392.5771,
+      465.2497,
+      537.6965,
+      610.0775,
+      682.5645
+    ],
+    "y_ticks_value": [
+      0.25,
+      0.2,
+      0.15,
+      0.1,
+      0.05,
+      0.0,
+      -0.05
+    ],
+    "x_fit": {
+      "px_per_um": 1.8559323093440718,
+      "offset_px": 880.8124002002862,
+      "max_abs_residual_px": 0.17720251018658928
+    },
+    "y_fit": {
+      "value_per_px": -0.000690343526901611,
+      "offset": 0.42116737584603364,
+      "max_abs_residual_value": 0.00015429060227603597,
+      "px_per_0p05": 72.4277088892384
+    },
+    "tick_labels": "read by eye from the figure: x 0,50,...,250 ; y -0.05,0,0.05,...,0.25"
+  },
+  "series": {
+    "grid_movavg30_raster_main": "thick black line = moving average over a 30 um window centred on each micron for distances >20 um (Methods p.1088); integer um 20..260",
+    "shuffle_movavg30_raster_main": "thick red line = same procedure on the shuffled data (1,000 shuffles); lower/upper not given",
+    "grid_movavg30_vector_SI_S4A": "exact 241 vertices (20..260 um) of the grid-cell thick line in SI Fig S4A; lower/upper = ends of the light-gray SEM bars drawn at each micron (legend: 'light bands depicting SEM'); x given as nominal integer um (path x deviates <=0.021 um)",
+    "grid_bin10_vector_SI_S4A": "exact vertices of the thin dark line in SI S4A (24 vertices; the 25th vertex in the PDF is the line clipped at the right axis limit, x=260.05 um, dropped); x as plotted: 25.32 + 10.127 k um (k=0..23), i.e. a step of 10.127 um, not exactly 10 um"
+  },
+  "vector_calibration_SI_S4A": {
+    "x_ticks_pt": [
+      135.0259,
+      161.7007,
+      188.3599,
+      215.0347,
+      241.6938
+    ],
+    "x_ticks_um": [
+      50,
+      100,
+      150,
+      200,
+      250
+    ],
+    "y_ticks_pt": [
+      217.1323,
+      170.481,
+      123.8521
+    ],
+    "y_ticks_value": [
+      0.0,
+      0.1,
+      0.2
+    ],
+    "x_fit_max_abs_residual_um": 0.00884852140487169,
+    "y_fit_max_abs_residual": 1.6009041529235768e-05,
+    "origin_check": {
+      "x_at_yaxis_um": 0.00871326596416111,
+      "y_at_xaxis_value": -0.050021120763503235
+    },
+    "label_check": "tick labels matched against the SI PDF text layer (S4A x: 50..250; y: 0, 0.1, 0.2)",
+    "line_vs_errorbar_centre_max_dev_pt": 0.01313018798828125
+  },
+  "cross_check_raster_vs_vector": {
+    "thick_line": {
+      "window_1_um": {
+        "mean": 2.2808088442994877e-05,
+        "rms": 0.00323751870596289,
+        "max_abs": 0.012982146753761026
+      },
+      "window_3_um": {
+        "mean": 2.9412205576123228e-05,
+        "rms": 0.0015177070574650827,
+        "max_abs": 0.00910070400898394
+      },
+      "window_5_um": {
+        "mean": 1.2018601105610531e-05,
+        "rms": 0.0011505710178164859,
+        "max_abs": 0.007859779301167588
+      },
+      "window_9_um": {
+        "mean": -2.2336974024745583e-06,
+        "rms": 0.0008023554952147356,
+        "max_abs": 0.0036197087555417395
+      },
+      "window_15_um": {
+        "mean": 1.157739689202176e-05,
+        "rms": 0.0005839856899345716,
+        "max_abs": 0.0026149683833998905
+      }
+    },
+    "pearson_r": 0.9978638971110233,
+    "n_compared": 233,
+    "x_shift_scan": {
+      "rms_vs_shift_um": {
+        "-1.0": 0.00434,
+        "-0.8": 0.00341,
+        "-0.6": 0.00268,
+        "-0.4": 0.00235,
+        "-0.2": 0.00257,
+        "+0.0": 0.00324,
+        "+0.2": 0.00276,
+        "+0.4": 0.00274,
+        "+0.6": 0.00319,
+        "+0.8": 0.00396
+      },
+      "rms_at_zero": 0.00323751870596289,
+      "rms_min_within_2um": 0.0023468182963265155,
+      "argmin_um": -0.3999999999999986,
+      "reading": "W-shaped (minima at about -0.4 and +0.2..0.4 um, local maximum at 0): the 4-px stroke averages neighbouring micrometres, so a +-0.3 um blur lowers the rms; there is no systematic x offset above ~0.4 um (0.7 px); the 5-tick and 6-tick x calibrations differ by <=0.04 px"
+    },
+    "interpretation": "mean difference ~0 and r=0.9979 across independent calibrations: the main-paper Fig 4B thick line and the SI S4A grid-cell line are the same data. The residual rms at 1 um (0.0032) is the raster resolution limit: the vector line jitters by rms 0.0058 between neighbouring micrometres, which a 4-px wide stroke sampled every 1.86 px cannot resolve.",
+    "thin_line_vertices_on_dark_pixels_in_main_raster": {
+      "fraction": 1.0,
+      "n": 24,
+      "criterion": "min gray<90 within +-2 px of the vector vertex mapped through the main-figure calibration"
+    }
+  },
+  "estimated_digitisation_error": {
+    "raster_thick_line_value": "1 sigma ~ 0.0032 for a single 1-um value (rms vs exact vector), ~0.0012 for 5-um averages, ~0.0006 for 15-um averages; no bias (mean 2.3e-05)",
+    "raster_thick_line_x": "<= 0.4 um (tick centroid residual 0.18 px = 0.10 um; shift scan against the vector curve is flat within +-0.4 um, see x_shift_scan)",
+    "raster_shuffle_value": "~0.0015 (2 px; band centre; thin red line and black line crossings add up to ~1 px)",
+    "vector_series": "<= 2e-5 in value, <= 0.02 um in x (path rounding 0.01 pt)"
+  },
+  "shuffle_summary": {
+    "mean": 0.05045646883054133,
+    "min": 0.04140997977268929,
+    "max": 0.06236868555138081,
+    "n": 241
+  },
+  "source_statistic_definitions": {
+    "citation": "Heys JG, Rangarajan KV, Dombeck DA (2014) The Functional Micro-organization of Grid Cells Revealed by Cellular-Resolution Imaging. Neuron 84:1079-1090. doi:10.1016/j.neuron.2014.10.048",
+    "fig4B_quantity_and_inclusion": [
+      {
+        "q": "computed as the Pearson's correlation between the mean DF/F versus track position traces",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "the correlated quantity: mean DF/F vs 5-cm track-position profile of each cell ('mean track firing pattern')"
+      },
+      {
+        "q": "function of linear track position in 5 cm bins",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "track profile resolution"
+      },
+      {
+        "q": "continuous running periods greater than 30 cm in length",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "time points kept only during running bouts >30 cm ..."
+      },
+      {
+        "q": "running velocity was greater than 1 cm/s",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "... with velocity >1 cm/s"
+      },
+      {
+        "q": "grid cells were defined based on the classifier developed and outlined",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "grid-cell inclusion (Domnisoru et al. 2013): >=3 in/out-of-field transitions; in-field mean DF/F >= 2x out-of-field; 30% of bins assigned; widest field <100 cm"
+      },
+      {
+        "q": "the widest grid field was less than 100 cm",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "criterion (4) of the grid-cell classifier"
+      },
+      {
+        "q": "Euclidean distance between the centroids of each neuron's ROI",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "anatomical distance between two cells (2D, in the imaging plane)"
+      },
+      {
+        "q": "from neurons separated by more than 20 microns were included",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "pairs closer than 20 um are excluded (possible signal cross-talk)"
+      },
+      {
+        "q": "combined the results from all 16 imaging fields",
+        "pdf_page": 6,
+        "journal_page": "1084",
+        "what": "all pairs from all 16 fields pooled for Fig 4B"
+      }
+    ],
+    "fig4B_moving_average_bins_shuffle": [
+      {
+        "q": "within a 30 micron pairwise distance window centered upon each micron",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "thick dark line: 30-um moving average at every micron, for distances >20 um"
+      },
+      {
+        "q": "binning the pairwise distances into 10 micron bins",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "thin dark line: mean correlation in each 10-um bin"
+      },
+      {
+        "q": "randomly assigned the mean track firing pattern of a different grid cell",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "shuffle: positions fixed, track profiles reassigned among grid cells within each imaging field"
+      },
+      {
+        "q": "within each imaging field the grid cells were left in the same location",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "shuffle is within field"
+      },
+      {
+        "q": "randomization procedure was repeated 1,000 times",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "1,000 shuffles; the same sliding-window procedure is applied to each"
+      },
+      {
+        "q": "number of times the real data mean correlation was greater than",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "bootstrap p per 30-um window (or 'less than'), divided by 1,000"
+      },
+      {
+        "q": "light bands depicting SEM",
+        "pdf_page": 6,
+        "journal_page": "1084",
+        "what": "Fig 4B legend: the gray band is SEM"
+      },
+      {
+        "q": "All data in the figures are presented as mean \u00b1 SD",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "Methods general statement; the exceptions listed are 4C, S2C and S4B only - INCONSISTENT with the 4B legend, see report"
+      },
+      {
+        "q": "where error represents SEM",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "completes the sentence: '... except in reference to the plots shown in Figures 4C, S2C, and S4B, where error represents SEM'"
+      }
+    ],
+    "dataset_sizes_fov": [
+      {
+        "q": "we identified 259 neurons as grid cells (out of 1,122 identified active neurons)",
+        "pdf_page": 2,
+        "journal_page": "1080",
+        "what": "grid cells / active neurons, 16 imaging fields, 7 mice"
+      },
+      {
+        "q": "range of 9\u201334 grid cells/field",
+        "pdf_page": 2,
+        "journal_page": "1080",
+        "what": "grid cells per field 16 \u00b1 7 (mean \u00b1 SD)"
+      },
+      {
+        "q": "380\u2013450 \u00b5m medial-lateral by 300\u2013370 \u00b5m dorsal-ventral",
+        "pdf_page": 2,
+        "journal_page": "1080",
+        "what": "field-of-view size (16 fields in 7 mice)"
+      }
+    ],
+    "SI": [
+      {
+        "q": "Thin dark line represents mean of data binned at 10 micron increments",
+        "pdf_page": 11,
+        "journal_page": "SI 10",
+        "what": "SI Fig S4A legend (same plot for grid cells, plus non-grid cells in blue)"
+      },
+      {
+        "q": "light bands depicting SEM",
+        "pdf_page": 11,
+        "journal_page": "SI 10",
+        "what": "SI Fig S4A legend"
+      },
+      {
+        "q": "Error bars indicate SEM",
+        "pdf_page": 12,
+        "journal_page": "SI 11",
+        "what": "SI Fig S4B legend (grid and non-grid bars)"
+      }
+    ]
+  },
+  "script": "scripts/digitise_heys2014.py",
+  "overlay_legend": "orange + = calibration ticks; green circles = raster thick line; magenta circles = raster shuffle; cyan line and yellow squares = exact SI S4A thick/thin lines mapped through the main-figure calibration (should sit on the drawn black lines)"
+}

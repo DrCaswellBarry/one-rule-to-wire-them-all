@@ -1,0 +1,20 @@
+# Main environment (Python 3.14). The versions are those reported in the Key Resources table of the paper.
+numpy==2.4.2
+scipy==1.17.1
+matplotlib==3.10.8
+scikit-learn==1.8.0
+torch==2.14.1          # the CPU build is enough for the notebooks; the code uses Apple Metal (mps) when present
+ripser==0.6.14         # persistent homology (Tralie et al., 2018)
+pillow>=12.1.1         # figure comparison, composing the supplementary pages
+# To rebuild Tables S1 and S4 (figures/tables_S1_S4.py, notebooks/networks_and_tables.py)
+openpyxl
+# To redraw Figure S6 panels E to I from the saved PDF (figures/figS06b_edge.py); pypdf (the older PyPDF2 also works, if that is what is installed)
+pypdf
+# Only for the three-dimensional renders of Figure S8E (figures/fig3_design.py)
+scikit-image
+# To open and run the .py notebooks as Jupyter notebooks (notebooks/run_all.py --as-notebook)
+jupytext
+ipykernel
+nbconvert
+# Only for analysis/digitise/ (reads values off the published figures; needs the publishers' PDFs, which are not deposited)
+pymupdf==1.28.2

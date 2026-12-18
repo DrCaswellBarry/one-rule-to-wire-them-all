@@ -1,0 +1,165 @@
+{
+  "figure": "Gu et al. 2018, Cell 175:736-750, Figure S4J (supplemental figure bundled in the same PDF)",
+  "file": "Gu (2018) A Map-like Micro-Organization of Grid Cells in the.pdf",
+  "pdf_path": "Gu (2018) A Map-like Micro-Organization of Grid Cells in the.pdf",
+  "pdf_page_1based": 39,
+  "panel": "S4J (legend on PDF p.40)",
+  "legend_text_summary": "each dot = one module (n = 29); red dashed = best-fit line; printed r^2 = 0.48, p = 3.4e-5 (legend/figure)",
+  "method": "vector extraction with PyMuPDF get_drawings(): 29 filled-circle markers (centre of each path bbox); axes calibrated from tick strokes",
+  "calibration": {
+    "x_ticks_pt": [
+      464.126,
+      480.275,
+      496.426,
+      512.575
+    ],
+    "x_ticks_value_m": [
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "y_ticks_pt": [
+      249.499,
+      255.584,
+      261.669,
+      267.755,
+      273.84,
+      279.926,
+      286.011,
+      292.096,
+      298.183,
+      304.268,
+      310.353
+    ],
+    "y_ticks_value_um": [
+      260,
+      240,
+      220,
+      200,
+      180,
+      160,
+      140,
+      120,
+      100,
+      80,
+      60
+    ],
+    "x_fit": {
+      "m_per_pt": 0.03096013257444186,
+      "offset": -13.869396285153629,
+      "max_abs_residual": 1.8801929217104885e-05
+    },
+    "y_fit": {
+      "um_per_pt": -3.2865221284062316,
+      "offset": 1079.9825616027924,
+      "max_abs_residual": 0.002612243752082577
+    },
+    "tick_labels": "outlined glyphs; x labels 0.5,1,1.5,2 ; y labels 60,100,...,260 (minor ticks every 20 um) read from a 500-dpi render"
+  },
+  "n_points": 29,
+  "plotted_fit_line": {
+    "end1": [
+      0.4923278059855196,
+      61.229605626884336
+    ],
+    "end2": [
+      1.7331169106747826,
+      250.7961779221488
+    ],
+    "slope_um_per_m": 152.77904325468634,
+    "intercept_um": -13.987765539262185
+  },
+  "ols_from_digitised_points": {
+    "slope_um_per_m": 105.65496203008809,
+    "intercept_um": 38.83263967246077,
+    "r2": 0.47665563950757645,
+    "p": 3.400706407559303e-05,
+    "pearson_r": 0.690402519916879,
+    "spearman_rho": 0.7034876917777335
+  },
+  "check_against_printed": "printed r^2 = 0.48; p = 3.4e-5 (Pearson on the 29 digitised points gives r^2=0.477, p=3.4e-05): digitisation reproduces the published statistics",
+  "plotted_line_note": "the plotted red dashed line (slope 152.8 um/m) is NOT the OLS regression of the dots (slope 105.7 um/m); its slope equals the reduced-major-axis slope SDy/SDx = 153.0 um/m but it sits ~14 um below the RMA line through the centroid, so the fitting method is not stated in the paper and the line should be quoted only as 'plotted best-fit line'",
+  "summary_um": {
+    "min": 62.69875162715573,
+    "max": 232.67768012019383,
+    "mean": 126.45396490196265,
+    "median": 116.02911250511386
+  },
+  "summary_module_spacing_m": {
+    "min": 0.5000220149582972,
+    "max": 1.7000054041418444,
+    "mean": 0.829315760906235,
+    "median": 0.6999934999186781
+  },
+  "definition_of_plotted_quantities": {
+    "y": "'mean distance from these six vertices to the origin' (PDF p.27, e11): the six local maxima nearest the origin of the untransformed phase-cluster autocorrelogram",
+    "x": "spacing of the associated grid module from the spatial-tuning (grid) lattice fit (best-fit 2D lattice spacing, m); see report for the lattice-fit text"
+  },
+  "estimated_digitisation_error": {
+    "x_m": "<= 3e-5 m (path coordinates 0.01 pt; 1 pt = 0.031 m)",
+    "y_um": "<= 0.05 um (0.01 pt; 1 pt = 3.29 um)",
+    "caveat": "two or more modules can plot on top of each other; markers have 1.87-pt diameter, all 29 resolved as separate paths"
+  },
+  "source_statistic_definitions": {
+    "figS4J_S4L": [
+      {
+        "q": "Each dot represents one module (n = 29)",
+        "pdf_page": 40,
+        "journal_page": "Figure S4 legend",
+        "what": "S4J: one dot per module; red dashed = best-fit line; p = 3.4e-5"
+      },
+      {
+        "q": "mean distance from these six vertices to the origin",
+        "pdf_page": 27,
+        "journal_page": "e11",
+        "what": "S4J y: spacing of phase clusters (six autocorrelogram maxima nearest the origin of the phase-cluster autocorrelogram)"
+      },
+      {
+        "q": "individual distances from the six vertices to the origin",
+        "pdf_page": 27,
+        "journal_page": "e11",
+        "what": "S4L: individual (not mean) vertex distances"
+      },
+      {
+        "q": "spacing of this lattice and the angle of the best fit slices",
+        "pdf_page": 25,
+        "journal_page": "e9",
+        "what": "S4J x: spacing of the best-fit (spatial-tuning) lattice of the module, from the slice fits"
+      }
+    ],
+    "dataset_sizes_fov": [
+      {
+        "q": "410 \u00d7 410 \u00b5m FOV",
+        "pdf_page": 20,
+        "journal_page": "e4",
+        "what": "field of view 410 x 410 um (512 x 512 px); 'size of the FOV was 410 um x 410 um (0.168 mm2)' on PDF p.19"
+      },
+      {
+        "q": "294 grid and 631 non-grid cells in 18 FOVs of six mice",
+        "pdf_page": 5,
+        "journal_page": "739",
+        "what": "Fig 2D: all grid cells (the module-1 subset in 4G is not itemised)"
+      },
+      {
+        "q": "among the 33 identified modules with at least 14 cells",
+        "pdf_page": 8,
+        "journal_page": "742",
+        "what": "29 of these modules had >=5 autocorrelogram maxima (used in S4J, n = 29)"
+      },
+      {
+        "q": "a grid cell must have at least two spatial fields on a track",
+        "pdf_page": 23,
+        "journal_page": "e7",
+        "what": "1D grid-cell classifier, criterion 1 of 5 (classifier follows Domnisoru 2013 / Yoon 2016)"
+      },
+      {
+        "q": "non-overlapping 5cm bins",
+        "pdf_page": 21,
+        "journal_page": "e5",
+        "what": "mean DF/F vs track position, 5-cm bins; frames below a per-session speed threshold excluded"
+      }
+    ]
+  },
+  "script": "scripts/digitise_gu2018_figS4jl.py"
+}

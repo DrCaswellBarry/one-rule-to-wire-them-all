@@ -1,0 +1,19 @@
+edge_fig.log (the script that drew the edge figure): every number drawn, with its source
+a: opensheet._profile, cos M 20 and smooth M 60, lambda 19.6 units
+b: open_ohex_ft_s1_snaps.npz, last 30,000 tau; r.m.s. standing / s.d. by 20-unit band inside the edge: [0.12, 0.044, 0.023, 0.014, 0.01]
+c: open_ohex_ft_s1.pt; share of the imprint's power at |k| lambda 1.6 to 1.9 (sqrt 3 harmonic): 0.867; |D(x,0)/W_bar(0)| max 0.230
+d: s 0.1, q 0.00036, tracking 0.543 (range [0.5217, 0.5468]), coverage 0.899 of uniform (open_imprint_scan_ohex_ft_s1.json)
+d: s 0.25, q 0.00227, tracking 0.7503 (range [0.5942, 0.9365]), coverage 0.77 of uniform (open_imprint_scan_ohex_ft_s1.json)
+d: s 0.5, q 0.00903, tracking 0.012 (range [0.0001, 0.0752]), coverage 0.546 of uniform (open_imprint_scan_ohex_ft_s1.json)
+d: s 1.0, q 0.03517, tracking -0.0034 (range [-0.0161, 0.042]), coverage 0.449 of uniform (open_imprint_scan_ohex_ft_s1.json)
+d: edge only, q 0.01772, tracking 0.822, coverage 0.642
+d: centre only, q 0.01417, tracking 0.0066, coverage 0.674
+e: K square cos M 20: tracking 0.9658 (open_edge_drag.json)
+e: K square smooth M 60: tracking 0.959 (open_edge_drag.json)
+e: K disc smooth M 60: tracking 0.9506 (open_edge_drag.json)
+e: K disc smooth M 100: tracking 0.9571 (open_edge_drag.json)
+e: ohex_ft_s1 square cos M 20: tracking 0.5451 (open_edge_drag.json)
+e: ohex_ft_s1 square smooth M 60: tracking 0.9166 (open_edge_drag.json)
+e: ohex_ft_s1 disc smooth M 60: tracking 0.9008 (open_edge_drag.json)
+e: ohex_ft_s1 disc smooth M 100: tracking 0.8959 (open_edge_drag.json)
+output: edge_fig.png 2044 x 1333 px at 300 dpi = 173.1 x 112.9 mm (tight bounding box); edge_fig.pdf

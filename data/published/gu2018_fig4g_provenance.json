@@ -1,0 +1,305 @@
+{
+  "figure": "Gu et al. 2018, Cell 175:736-750, Figure 4G",
+  "file": "Gu (2018) A Map-like Micro-Organization of Grid Cells in the.pdf",
+  "pdf_path": "Gu (2018) A Map-like Micro-Organization of Grid Cells in the.pdf",
+  "pdf_page_1based": 7,
+  "journal_page": 741,
+  "panel": "G: pairwise phase versus physical distance, module-1 cell pairs, bin width 30 um; 10,246 cell pairs in 17 modules of six mice (legend)",
+  "method": "vector extraction with PyMuPDF page.get_drawings(); axes calibrated from the drawn tick strokes; data read from exact path vertices (no pixel digitisation)",
+  "calibration": {
+    "x_ticks_pt": [
+      295.995,
+      316.394,
+      336.794,
+      357.193,
+      377.593,
+      397.992
+    ],
+    "x_ticks_um": [
+      0,
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "y_ticks_pt": [
+      350.25,
+      377.433,
+      404.617,
+      431.801
+    ],
+    "y_ticks_value": [
+      0.4,
+      0.35,
+      0.3,
+      0.25
+    ],
+    "x_fit": {
+      "um_per_pt": 4.902093622197174,
+      "offset_um": -1450.994472497049,
+      "max_abs_residual_um": 0.0015515588127072988
+    },
+    "y_fit": {
+      "value_per_pt": -0.0018393377125450322,
+      "offset": 1.044227551076752,
+      "max_abs_residual": 7.184893582312668e-07
+    },
+    "tick_label_identification": "tick labels are outlined glyph paths (no text layer); values 0..500 and 0.25..0.40 read by eye from a 500-dpi render and confirmed by the overlay PNG; tick spacing is uniform to 0.01 pt"
+  },
+  "series": {
+    "real": "black polyline: 16 vertices at the bin means; lower/upper = ends of the black vertical error bars (centred on the mean to <=0.002 pt); legend: 'Error bars: mean +- SEM' (Cell p.742) and Methods: mean and standard error of each 30-um bin",
+    "shuffle": "grey: 16 per-bin means read from the 16 grey cap strokes (the grey polyline between the 45 and 195 um vertices is Bezier-simplified in the PDF, replacing the vertices at 75, 105, 135 and 165 um, so the caps are used instead); shuffle error bars have zero drawn length (upper cap = lower cap), so no lower/upper given"
+  },
+  "y_axis_units_inference": "not stated in the text quoted: values behave as distances in a unit rhombus of side 1 (maximum possible 1/sqrt(3)=0.577); a Monte Carlo of uniformly random phase pairs gives a mean periodic phase distance of 0.351, close to the plotted shuffle level 0.335 (non-uniform phase sampling lowers it)",
+  "x_bin_structure": "30-um bins, centres 15,45,...,465 um (polyline vertices fall at 15.0+30k um to within 0.007 um)",
+  "highlight_box_um": [
+    0.01,
+    121.34
+  ],
+  "significance_stars": [
+    {
+      "n_stars": 3,
+      "centre_um": 54.1,
+      "centre_value": 0.3144,
+      "assigned_bin_um": 45,
+      "gap_to_error_bar_pt": 0.0,
+      "runner_up_bin_um": 75,
+      "runner_up_gap_pt": 6.73
+    },
+    {
+      "n_stars": 3,
+      "centre_um": 60.9,
+      "centre_value": 0.2608,
+      "assigned_bin_um": 15,
+      "gap_to_error_bar_pt": 2.73,
+      "runner_up_bin_um": 45,
+      "runner_up_gap_pt": 25.74
+    },
+    {
+      "n_stars": 3,
+      "centre_um": 93.8,
+      "centre_value": 0.3677,
+      "assigned_bin_um": 105,
+      "gap_to_error_bar_pt": 3.83,
+      "runner_up_bin_um": 135,
+      "runner_up_gap_pt": 7.49
+    },
+    {
+      "n_stars": 3,
+      "centre_um": 147.8,
+      "centre_value": 0.3571,
+      "assigned_bin_um": 135,
+      "gap_to_error_bar_pt": 1.53,
+      "runner_up_bin_um": 105,
+      "runner_up_gap_pt": 1.93
+    },
+    {
+      "n_stars": 2,
+      "centre_um": 169.8,
+      "centre_value": 0.3205,
+      "assigned_bin_um": 165,
+      "gap_to_error_bar_pt": 0.74,
+      "runner_up_bin_um": 225,
+      "runner_up_gap_pt": 7.13
+    },
+    {
+      "n_stars": 3,
+      "centre_um": 223.7,
+      "centre_value": 0.3604,
+      "assigned_bin_um": 195,
+      "gap_to_error_bar_pt": 2.28,
+      "runner_up_bin_um": 225,
+      "runner_up_gap_pt": 10.39
+    },
+    {
+      "n_stars": 1,
+      "centre_um": 285.4,
+      "centre_value": 0.3096,
+      "assigned_bin_um": 285,
+      "gap_to_error_bar_pt": 1.56,
+      "runner_up_bin_um": 255,
+      "runner_up_gap_pt": 7.2
+    },
+    {
+      "n_stars": 3,
+      "centre_um": 326.6,
+      "centre_value": 0.3853,
+      "assigned_bin_um": 345,
+      "gap_to_error_bar_pt": 1.88,
+      "runner_up_bin_um": 375,
+      "runner_up_gap_pt": 3.07
+    },
+    {
+      "n_stars": 3,
+      "centre_um": 372.5,
+      "centre_value": 0.4087,
+      "assigned_bin_um": 375,
+      "gap_to_error_bar_pt": 2.84,
+      "runner_up_bin_um": 465,
+      "runner_up_gap_pt": 12.06
+    }
+  ],
+  "star_note": "stars (*p<=0.05, **p<=0.01, ***p<=0.001 vs the mean shuffled curve, legend p.8/PDF) are red glyph groups drawn beside the points; each group is assigned to the bin whose error bar is nearest in 2D; assignment is by proximity, not by any stored link, so treat it as approximate (the runner-up bin and gap are listed)",
+  "estimated_digitisation_error": {
+    "x_um": "<= 0.05 um (path coordinates stored to 0.001-0.01 pt; 1 pt = 4.9 um)",
+    "y_value": "<= 2e-5 (0.01 pt rounding x 1.84e-3 per pt); calibration residual 7.2e-07",
+    "caveat": "error here is the extraction error only; it does not include figure-rendering choices by the authors (e.g. what the plotted error bar is)"
+  },
+  "source_statistic_definitions": {
+    "citation": "Gu Y, et al. (2018) A Map-like Micro-Organization of Grid Cells in the Medial Entorhinal Cortex. Cell 175:736-750. doi:10.1016/j.cell.2018.08.066",
+    "fig4G_quantity_and_inclusion": [
+      {
+        "q": "Pairwise phase versus physical distances of all module 1 cells",
+        "pdf_page": 7,
+        "journal_page": "741",
+        "what": "Fig 4G legend: module 1 = module with the smallest spacing"
+      },
+      {
+        "q": "10,246 cell pairs in 17 modules of six",
+        "pdf_page": 7,
+        "journal_page": "741",
+        "what": "number of pairs / modules (legend continues 'mice')"
+      },
+      {
+        "q": "we computed all physical distances between cell pairs in a given FOV",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "physical distance X: all pairs within each FOV, concatenated across FOVs"
+      },
+      {
+        "q": "the distance of their starting points in the same unit-rhombus",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "phase distance Y between two co-modular cells"
+      },
+      {
+        "q": "calculated as the shortest distance between the starting point of cell a",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "minimum over the nine lattice-equivalent positions of cell b"
+      },
+      {
+        "q": "to parallel slices in a 2D triangular lattice",
+        "pdf_page": 24,
+        "journal_page": "e8",
+        "what": "phases are estimated by fitting each cell's 1D DF/F response on the VR track (best-fit slice start point)"
+      },
+      {
+        "q": "quantified by the Pearson's linear correlation coefficient between them",
+        "pdf_page": 25,
+        "journal_page": "e9",
+        "what": "slice-fit score (data vs modelled 1D slice)"
+      },
+      {
+        "q": "absolute error: 0.08 \u00b1 0.01",
+        "pdf_page": 8,
+        "journal_page": "742",
+        "what": "accuracy of 1D-derived vs 2D 'ground truth' phase distances (linear correlation r^2 = 0.71)"
+      }
+    ],
+    "fig4G_binning_error_bars_shuffle": [
+      {
+        "q": "binned the elements of X using a bin width of 30 \u00b5m",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "30-um bins of physical distance; curve plotted against bin centres (15, 45, ... um)"
+      },
+      {
+        "q": "the mean and standard errors of each group were calculated",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "per-bin mean and standard error of Y"
+      },
+      {
+        "q": "Error bars: mean \u00b1 SEM",
+        "pdf_page": 8,
+        "journal_page": "742",
+        "what": "legend of Fig 4 (applies to 4G bars)"
+      },
+      {
+        "q": "randomly permuting the elements of Y with respect to X",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "shuffle: permute phase distances over pairs, pooled across FOVs"
+      },
+      {
+        "q": "generated 100 such shuffled (binned) curves and took their average",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "grey curve = mean of 100 shuffled binned curves"
+      },
+      {
+        "q": "further (in absolute value) from the value of the mean shuffled curve",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "significance rule per bin (95% of shuffled curves)"
+      },
+      {
+        "q": "percentage of shuffled data points that are below",
+        "pdf_page": 8,
+        "journal_page": "742",
+        "what": "legend: p-values in (E),(G); *p<=0.05, **p<=0.01, ***p<=0.001"
+      }
+    ],
+    "dataset_sizes_fov": [
+      {
+        "q": "410 \u00d7 410 \u00b5m FOV",
+        "pdf_page": 20,
+        "journal_page": "e4",
+        "what": "field of view 410 x 410 um (512 x 512 px); 'size of the FOV was 410 um x 410 um (0.168 mm2)' on PDF p.19"
+      },
+      {
+        "q": "294 grid and 631 non-grid cells in 18 FOVs of six mice",
+        "pdf_page": 5,
+        "journal_page": "739",
+        "what": "Fig 2D: all grid cells (the module-1 subset in 4G is not itemised)"
+      },
+      {
+        "q": "among the 33 identified modules with at least 14 cells",
+        "pdf_page": 8,
+        "journal_page": "742",
+        "what": "29 of these modules had >=5 autocorrelogram maxima (used in S4J, n = 29)"
+      },
+      {
+        "q": "a grid cell must have at least two spatial fields on a track",
+        "pdf_page": 23,
+        "journal_page": "e7",
+        "what": "1D grid-cell classifier, criterion 1 of 5 (classifier follows Domnisoru 2013 / Yoon 2016)"
+      },
+      {
+        "q": "non-overlapping 5cm bins",
+        "pdf_page": 21,
+        "journal_page": "e5",
+        "what": "mean DF/F vs track position, 5-cm bins; frames below a per-session speed threshold excluded"
+      }
+    ],
+    "figS4J_S4L": [
+      {
+        "q": "Each dot represents one module (n = 29)",
+        "pdf_page": 40,
+        "journal_page": "Figure S4 legend",
+        "what": "S4J: one dot per module; red dashed = best-fit line; p = 3.4e-5"
+      },
+      {
+        "q": "mean distance from these six vertices to the origin",
+        "pdf_page": 27,
+        "journal_page": "e11",
+        "what": "S4J y: spacing of phase clusters (six autocorrelogram maxima nearest the origin of the phase-cluster autocorrelogram)"
+      },
+      {
+        "q": "individual distances from the six vertices to the origin",
+        "pdf_page": 27,
+        "journal_page": "e11",
+        "what": "S4L: individual (not mean) vertex distances"
+      },
+      {
+        "q": "spacing of this lattice and the angle of the best fit slices",
+        "pdf_page": 25,
+        "journal_page": "e9",
+        "what": "S4J x: spacing of the best-fit (spatial-tuning) lattice of the module, from the slice fits"
+      }
+    ]
+  },
+  "script": "scripts/digitise_gu2018_fig4g.py"
+}

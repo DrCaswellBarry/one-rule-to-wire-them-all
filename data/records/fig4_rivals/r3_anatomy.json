@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "script": "r3_anatomy.py",
+  "cutoff_um": 100.0,
+  "source": "Fernandez et al. (2022): PV onto excitatory (stellate and pyramidal) cells of MEC layer 2 drops off beyond 100 um",
+  "half_factor": 1.1774100225154747,
+  "tenth_factor": 2.145966026289347
+ },
+ "lam_over_sigma_i": {
+  "0.3": 2.7312548802587613,
+  "0.4": 3.007965625027482,
+  "0.5": 3.2678925921365027,
+  "0.6": 3.516442519111355,
+  "0.7": 3.756632054452095
+ },
+ "prediction_from_100um": {
+  "half_maximum": {
+   "sigma_i_um": 84.93218002880191,
+   "lam_um_rho0_5": 277.5492419501256,
+   "lam_um_rho0_3": 231.97143119468092,
+   "lam_um_rho0_7": 319.0589499506933
+  },
+  "tenth": {
+   "sigma_i_um": 46.599060178465606,
+   "lam_um_rho0_5": 152.28072355773085,
+   "lam_um_rho0_3": 127.2739105279059,
+   "lam_um_rho0_7": 175.05552317376606
+  }
+ },
+ "old_100_150": {
+  "half_maximum": [
+   277.5492419501256,
+   416.32386292518834
+  ],
+  "tenth": [
+   152.28072355773085,
+   228.4210853365963
+  ]
+ },
+ "fitted": {
+  "heys": {
+   "lam": 202.0,
+   "ci95": [
+    176.0,
+    236.0
+   ],
+   "src": "heys_forward.json primary_result.interval95",
+   "sigma_i_um": 61.813537105249594,
+   "sigma_i_rho0_3": 73.95867791762531,
+   "sigma_i_rho0_7": 53.771569073581176,
+   "frac_at_100um": 0.2702014093010075,
+   "half_at_um": 72.77987811485305,
+   "tenth_at_um": 132.6497505926416,
+   "inside_prediction": true
+  },
+  "gu1": {
+   "lam": 218.0,
+   "ci95": [
+    190.0,
+    252.0
+   ],
+   "src": "gu_forward.json fit_A.primary.intervals.scaled_95",
+   "sigma_i_um": 66.70965885616046,
+   "sigma_i_rho0_3": 79.81679102001146,
+   "sigma_i_rho0_7": 58.030703257627216,
+   "frac_at_100um": 0.32512341964933467,
+   "half_at_um": 78.54462093583152,
+   "tenth_at_um": 143.1566615306726,
+   "inside_prediction": true
+  },
+  "gu2": {
+   "lam": 180.0,
+   "ci95": [
+    162.0,
+    200.0
+   ],
+   "src": "gu_module2_fit.json fit_module2.primary.intervals.scaled_95",
+   "sigma_i_um": 55.081369697747164,
+   "sigma_i_rho0_3": 65.90377240184434,
+   "sigma_i_rho0_7": 47.91525957051788,
+   "frac_at_100um": 0.19243195786871942,
+   "half_at_um": 64.85335673600767,
+   "tenth_at_um": 118.20274805284895,
+   "inside_prediction": true
+  }
+ },
+ "lam200": {
+  "sigma_i_um": 61.20152188638574,
+  "sigma_i_range_rho": [
+   53.23917730057543,
+   73.22641377982704
+  ],
+  "frac_at_100um": 0.2631870588566444
+ }
+}

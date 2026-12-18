@@ -1,0 +1,14 @@
+{
+ "tag": "L15hexHS_s25",
+ "which": "W",
+ "mode": "random",
+ "beta": 1.2,
+ "n": 100,
+ "T": 600.0,
+ "delta": 0.4,
+ "every": 5.0,
+ "n_states": 12100,
+ "coverage": 1.0,
+ "ring_power_share_median": 0.969,
+ "minutes": 13.8
+}

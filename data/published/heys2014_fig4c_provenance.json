@@ -1,0 +1,302 @@
+{
+  "figure": "Heys, Rangarajan & Dombeck 2014, Neuron 84:1079-1090, Figure 4C",
+  "vector_source": {
+    "file": "Heys (2014) SI.pdf",
+    "pdf_path": "Heys (2014) SI.pdf",
+    "pdf_page_1based": 6,
+    "si_printed_page": 5,
+    "panels": "Figure S4B (bars, vector)"
+  },
+  "file": "Heys The Functional Micro-organization of Grid Cells Revealed by.pdf",
+  "pdf_path": "Heys The Functional Micro-organization of Grid Cells Revealed by.pdf",
+  "pdf_page_1based": 6,
+  "journal_page": 1084,
+  "panel": "4C (bars: mean track firing pattern correlation of grid-cell pairs separated by 20-50, 111-147, 200-256 um; error bars SEM)",
+  "raster_method": {
+    "description": "same embedded 300-dpi JPEG as Fig 4B. Bar tops (or the bottom for the negative bar) located by sub-pixel edge integration of the pixel coverage across the white/black transition, averaged over the bar flanks (excluding the error-bar stem); error-bar cap rows by darkness-weighted centroid."
+  },
+  "vector_cross_check": "SI Figure S4B (vector) plots the same grid-cell bars (black) and, in navy, the non-grid-cell bars at the same three distance groups; its y axis and rectangles were read exactly (7 y ticks, labels matched to the SI text layer).",
+  "calibration": {
+    "y_ticks_px": [
+      128.6644,
+      221.4424,
+      314.1799,
+      406.9854,
+      499.6668,
+      592.2931,
+      685.0449
+    ],
+    "y_ticks_value": [
+      0.25,
+      0.2,
+      0.15,
+      0.1,
+      0.05,
+      0.0,
+      -0.05
+    ],
+    "y_fit": {
+      "value_per_px": -0.0005392226988153985,
+      "offset": 0.3194079385011413,
+      "px_per_0p05": 92.72606681774236,
+      "max_abs_residual_value": 4.783640129837896e-05
+    },
+    "zero_row_px": 592.2930556472373,
+    "tick_labels": "read by eye: 0.25 ... -0.05 (step 0.05)"
+  },
+  "vector_calibration_SI_S4B": {
+    "y_ticks_pt": [
+      128.791,
+      150.311,
+      171.831,
+      193.351,
+      214.871,
+      236.39,
+      257.911
+    ],
+    "y_ticks_value": [
+      0.25,
+      0.2,
+      0.15,
+      0.1,
+      0.05,
+      0.0,
+      -0.05
+    ],
+    "y_fit": {
+      "value_per_pt": -0.002323427908928581,
+      "offset": 0.5492368161114417,
+      "max_abs_residual": 1.658685225947032e-06
+    }
+  },
+  "error_bar_semantics": "Methods: 'where error represents SEM' for Fig 4C, S2C, S4B (p.1088); legend 4C: 'Error bars indicate SEM'. Positive bars show only the upper half of the bar; sem = cap - bar top.",
+  "results": [
+    {
+      "series": "grid_cells_raster_main",
+      "distance_group": "20 to 50",
+      "x_lo_um": 20,
+      "x_hi_um": 50,
+      "y": 0.16703708438338008,
+      "sem": 0.024622267774915635,
+      "lower": 0.14241481660846445,
+      "upper": 0.19165935215829571
+    },
+    {
+      "series": "grid_cells_raster_main",
+      "distance_group": "111 to 147",
+      "x_lo_um": 111,
+      "x_hi_um": 147,
+      "y": -0.007205593967802237,
+      "sem": 0.01632227605964992,
+      "lower": -0.02347147372179592,
+      "upper": 0.00917307839750392
+    },
+    {
+      "series": "grid_cells_raster_main",
+      "distance_group": "200 to 256",
+      "x_lo_um": 200,
+      "x_hi_um": 256,
+      "y": 0.07685393828047121,
+      "sem": 0.01796449223397753,
+      "lower": 0.05888944604649368,
+      "upper": 0.09481843051444874
+    },
+    {
+      "series": "grid_cells_vector_SI_S4B",
+      "distance_group": "20 to 50",
+      "x_lo_um": 20,
+      "x_hi_um": 50,
+      "y": 0.16691437127604802,
+      "lower": 0.14219412787135033,
+      "upper": 0.19163667093713482,
+      "sem": 0.024721271532892247
+    },
+    {
+      "series": "grid_cells_vector_SI_S4B",
+      "distance_group": "111 to 147",
+      "x_lo_um": 111,
+      "x_hi_um": 147,
+      "y": -0.007061511106034257,
+      "lower": -0.02323308128911261,
+      "upper": 0.009109030948849628,
+      "sem": 0.01617105611898112
+    },
+    {
+      "series": "grid_cells_vector_SI_S4B",
+      "distance_group": "200 to 256",
+      "x_lo_um": 200,
+      "x_hi_um": 256,
+      "y": 0.07676539677177613,
+      "lower": 0.05854912777858501,
+      "upper": 0.09479692176421312,
+      "sem": 0.018123896992814054
+    },
+    {
+      "series": "nongrid_cells_vector_SI_S4B",
+      "distance_group": "20 to 50",
+      "x_lo_um": 20,
+      "x_hi_um": 50,
+      "y": 0.07007391304919897,
+      "lower": 0.06059464200071407,
+      "upper": 0.07955382224621843,
+      "sem": 0.00947959012275218
+    },
+    {
+      "series": "nongrid_cells_vector_SI_S4B",
+      "distance_group": "111 to 147",
+      "x_lo_um": 111,
+      "x_hi_um": 147,
+      "y": 0.03122626648109017,
+      "lower": 0.025094439023319315,
+      "upper": 0.03717395263394496,
+      "sem": 0.006039756805312824
+    },
+    {
+      "series": "nongrid_cells_vector_SI_S4B",
+      "distance_group": "200 to 256",
+      "x_lo_um": 200,
+      "x_hi_um": 256,
+      "y": 0.02899572463663591,
+      "lower": 0.022864038989650504,
+      "upper": 0.03494355260027626,
+      "sem": 0.006039756805312879
+    }
+  ],
+  "raster_minus_vector_grid_bars": [
+    {
+      "group": "20 to 50",
+      "d_y": 0.00012,
+      "d_sem": -0.0001
+    },
+    {
+      "group": "111 to 147",
+      "d_y": -0.00014,
+      "d_sem": 0.00015
+    },
+    {
+      "group": "200 to 256",
+      "d_y": 9e-05,
+      "d_sem": -0.00016
+    }
+  ],
+  "estimated_digitisation_error": {
+    "raster_bar_value": "<= 2e-4 (max |raster - vector| = 1.4e-04); 1 px = 5.4e-04",
+    "raster_sem": "<= 1e-3 (max |raster - vector| = 1.6e-04)",
+    "vector_series": "<= 1e-4 (path rounding 0.01 pt = 2.3e-5)"
+  },
+  "source_statistic_definitions": {
+    "citation": "Heys JG, Rangarajan KV, Dombeck DA (2014) The Functional Micro-organization of Grid Cells Revealed by Cellular-Resolution Imaging. Neuron 84:1079-1090. doi:10.1016/j.neuron.2014.10.048",
+    "fig4B_quantity_and_inclusion": [
+      {
+        "q": "computed as the Pearson's correlation between the mean DF/F versus track position traces",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "the correlated quantity: mean DF/F vs 5-cm track-position profile of each cell ('mean track firing pattern')"
+      },
+      {
+        "q": "function of linear track position in 5 cm bins",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "track profile resolution"
+      },
+      {
+        "q": "continuous running periods greater than 30 cm in length",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "time points kept only during running bouts >30 cm ..."
+      },
+      {
+        "q": "running velocity was greater than 1 cm/s",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "... with velocity >1 cm/s"
+      },
+      {
+        "q": "grid cells were defined based on the classifier developed and outlined",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "grid-cell inclusion (Domnisoru et al. 2013): >=3 in/out-of-field transitions; in-field mean DF/F >= 2x out-of-field; 30% of bins assigned; widest field <100 cm"
+      },
+      {
+        "q": "the widest grid field was less than 100 cm",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "criterion (4) of the grid-cell classifier"
+      },
+      {
+        "q": "Euclidean distance between the centroids of each neuron's ROI",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "anatomical distance between two cells (2D, in the imaging plane)"
+      },
+      {
+        "q": "from neurons separated by more than 20 microns were included",
+        "pdf_page": 10,
+        "journal_page": "1088",
+        "what": "pairs closer than 20 um are excluded (possible signal cross-talk)"
+      },
+      {
+        "q": "combined the results from all 16 imaging fields",
+        "pdf_page": 6,
+        "journal_page": "1084",
+        "what": "all pairs from all 16 fields pooled for Fig 4B"
+      }
+    ],
+    "fig4C_bars": [
+      {
+        "q": "position bins were chosen containing all micron steps in contiguous regions",
+        "pdf_page": 6,
+        "journal_page": "1084",
+        "what": "bins 20-50, 111-147, 200-256 um chosen from the contiguous stretches where real vs shuffle was above / below / not different"
+      },
+      {
+        "q": "Error bars indicate SEM",
+        "pdf_page": 6,
+        "journal_page": "1084",
+        "what": "Fig 4C legend (ANOVA p<1e-9; post hoc Tukey-Kramer **p<0.01 given in the text)"
+      }
+    ],
+    "dataset_sizes_fov": [
+      {
+        "q": "we identified 259 neurons as grid cells (out of 1,122 identified active neurons)",
+        "pdf_page": 2,
+        "journal_page": "1080",
+        "what": "grid cells / active neurons, 16 imaging fields, 7 mice"
+      },
+      {
+        "q": "range of 9\u201334 grid cells/field",
+        "pdf_page": 2,
+        "journal_page": "1080",
+        "what": "grid cells per field 16 \u00b1 7 (mean \u00b1 SD)"
+      },
+      {
+        "q": "380\u2013450 \u00b5m medial-lateral by 300\u2013370 \u00b5m dorsal-ventral",
+        "pdf_page": 2,
+        "journal_page": "1080",
+        "what": "field-of-view size (16 fields in 7 mice)"
+      }
+    ],
+    "SI": [
+      {
+        "q": "Thin dark line represents mean of data binned at 10 micron increments",
+        "pdf_page": 11,
+        "journal_page": "SI 10",
+        "what": "SI Fig S4A legend (same plot for grid cells, plus non-grid cells in blue)"
+      },
+      {
+        "q": "light bands depicting SEM",
+        "pdf_page": 11,
+        "journal_page": "SI 10",
+        "what": "SI Fig S4A legend"
+      },
+      {
+        "q": "Error bars indicate SEM",
+        "pdf_page": 12,
+        "journal_page": "SI 11",
+        "what": "SI Fig S4B legend (grid and non-grid bars)"
+      }
+    ]
+  },
+  "script": "scripts/digitise_heys2014.py",
+  "overlay_legend": "orange + = calibration ticks; green line = raster bar edge; magenta ticks = raster error-bar caps; cyan dashed = exact SI S4B bar value, yellow dashed = exact SI S4B error-bar ends (bar value -/+ SEM; the lower half is not drawn on positive bars), mapped through the main-figure calibration"
+}

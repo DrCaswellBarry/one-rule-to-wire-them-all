@@ -1,0 +1,98 @@
+[
+ {
+  "g": 1.02,
+  "beta": 0.0,
+  "kind": "noise",
+  "seed": 1
+ },
+ {
+  "g": 1.02,
+  "beta": 0.0,
+  "kind": "noise",
+  "seed": 2
+ },
+ {
+  "g": 1.02,
+  "beta": 0.0,
+  "kind": "q1",
+  "seed": 1
+ },
+ {
+  "g": 1.02,
+  "beta": 0.0,
+  "kind": "q12n",
+  "seed": 1
+ },
+ {
+  "g": 1.02,
+  "beta": 0.0,
+  "kind": "q12n",
+  "seed": 2
+ },
+ {
+  "g": 1.02,
+  "beta": 0.3,
+  "kind": "noise",
+  "seed": 1
+ },
+ {
+  "g": 1.02,
+  "beta": 0.3,
+  "kind": "noise",
+  "seed": 2
+ },
+ {
+  "g": 1.02,
+  "beta": 0.3,
+  "kind": "q1",
+  "seed": 1
+ },
+ {
+  "g": 1.02,
+  "beta": 0.3,
+  "kind": "q12n",
+  "seed": 2
+ },
+ {
+  "g": 1.02,
+  "beta": 0.3,
+  "kind": "q12",
+  "seed": 1
+ },
+ {
+  "g": 1.05,
+  "beta": 0.0,
+  "kind": "noise",
+  "seed": 1
+ },
+ {
+  "g": 1.05,
+  "beta": 0.0,
+  "kind": "noise",
+  "seed": 2
+ },
+ {
+  "g": 1.05,
+  "beta": 0.0,
+  "kind": "q1",
+  "seed": 1
+ },
+ {
+  "g": 1.05,
+  "beta": 0.0,
+  "kind": "q12n",
+  "seed": 2
+ },
+ {
+  "g": 1.05,
+  "beta": 0.0,
+  "kind": "q12cn",
+  "seed": 1
+ },
+ {
+  "g": 1.1,
+  "beta": 0.0,
+  "kind": "noise",
+  "seed": 1
+ }
+]

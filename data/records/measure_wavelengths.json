@@ -1,0 +1,56 @@
+[
+ {
+  "sigma_i": 4.0,
+  "beta": 0.0,
+  "pattern": "bands",
+  "kernel_peak_wavelength": 13.06,
+  "wavelength_peak": 13.1,
+  "wavelength_centroid": 13.09,
+  "ratio_to_sigma_i": 3.276
+ },
+ {
+  "sigma_i": 4.0,
+  "beta": 1.2,
+  "pattern": "honeycomb",
+  "kernel_peak_wavelength": 13.06,
+  "wavelength_peak": 13.42,
+  "wavelength_centroid": 13.28,
+  "ratio_to_sigma_i": 3.354
+ },
+ {
+  "sigma_i": 6.0,
+  "beta": 0.0,
+  "pattern": "bands",
+  "kernel_peak_wavelength": 19.56,
+  "wavelength_peak": 19.66,
+  "wavelength_centroid": 19.64,
+  "ratio_to_sigma_i": 3.276
+ },
+ {
+  "sigma_i": 6.0,
+  "beta": 1.2,
+  "pattern": "honeycomb",
+  "kernel_peak_wavelength": 19.56,
+  "wavelength_peak": 20.06,
+  "wavelength_centroid": 19.88,
+  "ratio_to_sigma_i": 3.344
+ },
+ {
+  "sigma_i": 8.0,
+  "beta": 0.0,
+  "pattern": "bands",
+  "kernel_peak_wavelength": 26.06,
+  "wavelength_peak": 26.31,
+  "wavelength_centroid": 26.03,
+  "ratio_to_sigma_i": 3.289
+ },
+ {
+  "sigma_i": 8.0,
+  "beta": 1.2,
+  "pattern": "honeycomb",
+  "kernel_peak_wavelength": 26.06,
+  "wavelength_peak": 26.47,
+  "wavelength_centroid": 26.44,
+  "ratio_to_sigma_i": 3.309
+ }
+]

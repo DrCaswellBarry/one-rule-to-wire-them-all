@@ -1,0 +1,148 @@
+{
+ "source": "parsed from the standard-output logs of runs stopped before writing a record (open_learn dhex_f, dhex_ft)",
+ "runs": {
+  "dhex_f_s1": [
+   {
+    "t": 10000,
+    "q": 0.1686,
+    "pattern": "honeycomb",
+    "orientation": -12.2,
+    "direction_deg": 64.97,
+    "speed": 0.05096,
+    "dev_to_line": 12.84
+   },
+   {
+    "t": 20000,
+    "q": 0.1089,
+    "pattern": "honeycomb",
+    "orientation": 4.1,
+    "direction_deg": 89.78,
+    "speed": 0.01998,
+    "dev_to_line": 4.34
+   },
+   {
+    "t": 30000,
+    "q": 0.08473,
+    "pattern": "honeycomb",
+    "orientation": 20.3,
+    "direction_deg": -77.59,
+    "speed": 0.03583,
+    "dev_to_line": 7.84
+   },
+   {
+    "t": 40000,
+    "q": 0.06814,
+    "pattern": "honeycomb",
+    "orientation": -17.3,
+    "direction_deg": -92.41,
+    "speed": 0.00849,
+    "dev_to_line": 14.85
+   },
+   {
+    "t": 50000,
+    "q": 0.07419,
+    "pattern": "honeycomb",
+    "orientation": 5.1,
+    "direction_deg": -64.68,
+    "speed": 0.00557,
+    "dev_to_line": 9.77
+   },
+   {
+    "t": 60000,
+    "q": 0.07891,
+    "pattern": "honeycomb",
+    "orientation": 26.1,
+    "direction_deg": -7.61,
+    "speed": 0.01077,
+    "dev_to_line": 3.75
+   }
+  ],
+  "dhex_ft_s1": [
+   {
+    "t": 10000,
+    "q": 0.009364,
+    "pattern": "honeycomb",
+    "orientation": 9.1,
+    "direction_deg": 18.36,
+    "speed": 0.0879,
+    "dev_to_line": 9.29
+   },
+   {
+    "t": 20000,
+    "q": 0.00389,
+    "pattern": "honeycomb",
+    "orientation": 8.7,
+    "direction_deg": 12.38,
+    "speed": 0.10408,
+    "dev_to_line": 3.7
+   },
+   {
+    "t": 30000,
+    "q": 0.00527,
+    "pattern": "honeycomb",
+    "orientation": 8.1,
+    "direction_deg": 9.99,
+    "speed": 0.10402,
+    "dev_to_line": 1.86
+   }
+  ],
+  "dhex_ft_s2": [
+   {
+    "t": 10000,
+    "q": 0.01491,
+    "pattern": "honeycomb",
+    "orientation": -22.0,
+    "direction_deg": 17.89,
+    "speed": 0.10075,
+    "dev_to_line": 9.93
+   },
+   {
+    "t": 20000,
+    "q": 0.01232,
+    "pattern": "honeycomb",
+    "orientation": -21.1,
+    "direction_deg": 17.52,
+    "speed": 0.10082,
+    "dev_to_line": 8.6
+   },
+   {
+    "t": 30000,
+    "q": 0.01548,
+    "pattern": "honeycomb",
+    "orientation": -20.2,
+    "direction_deg": 15.53,
+    "speed": 0.10026,
+    "dev_to_line": 5.74
+   }
+  ],
+  "dhex_ft_s3": [
+   {
+    "t": 10000,
+    "q": 0.01501,
+    "pattern": "honeycomb",
+    "orientation": -20.9,
+    "direction_deg": 18.16,
+    "speed": 0.10042,
+    "dev_to_line": 9.03
+   },
+   {
+    "t": 20000,
+    "q": 0.01446,
+    "pattern": "honeycomb",
+    "orientation": -20.1,
+    "direction_deg": 17.12,
+    "speed": 0.09991,
+    "dev_to_line": 7.21
+   },
+   {
+    "t": 30000,
+    "q": 0.01769,
+    "pattern": "honeycomb",
+    "orientation": -19.4,
+    "direction_deg": 16.84,
+    "speed": 0.10079,
+    "dev_to_line": 6.28
+   }
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+[
+ {
+  "notebook": "fig1_turing_patterns.py",
+  "passed": true,
+  "seconds": 66.4
+ },
+ {
+  "notebook": "fig2_learning_ring_torus.py",
+  "passed": true,
+  "seconds": 217.1
+ },
+ {
+  "notebook": "fig3_ceiling.py",
+  "passed": true,
+  "seconds": 47.9
+ },
+ {
+  "notebook": "fig4_phase_map.py",
+  "passed": true,
+  "seconds": 50.9
+ },
+ {
+  "notebook": "networks_and_tables.py",
+  "passed": true,
+  "seconds": 1.1
+ }
+]

@@ -1,0 +1,30 @@
+"""Two-axis mobility from saved push clouds, files given on the command line (Table S4).
+
+Two-axis mobility from saved push clouds, for any list of files (Table S4; Methods, Two-axis mobility). This is `mobility_all.py` with
+the files taken from the command line; the computation and the output line format are the same.
+
+Per start, the net phase rate of each of the two lattice waves over the push (unwrapped, cycles per tau) is regressed on the push
+direction (cos theta, sin theta) across the 100 starts, and the singular values of the 2 x 2 map are taken. A lattice that moves freely
+along both axes gives sigma2/sigma1 = 0.577 (waves 60 degrees apart); a ring of lattices gives about 0. The index is
+(sigma2/sigma1) / 0.577.
+
+Input: push clouds `push_<tag>_W_d0.4.npz`. Output: one line per network on stdout (saved as `mobility_new.txt`).
+Command (from the repository root):
+    python analysis/table_s4/mobility_dir.py push_L15hex_s41_W_d0.4.npz ... > mobility_new.txt
+"""
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+import paths  # noqa: E402  (repository paths)
+import sys, os, numpy as np
+
+for f in sys.argv[1:]:
+    z = np.load(f); ph = z["ph"].astype(np.float64); th = z["theta"].astype(np.float64)
+    n = 100; fr = len(ph) // n
+    P = np.unwrap(ph.reshape(n, fr, 2), axis=1); TH = th.reshape(n, fr)[:, 0]
+    T = 600.0
+    rate = (P[:, -1, :] - P[:, 0, :]) / T / (2 * np.pi)          # cycles per tau, per wave
+    A = np.column_stack([np.cos(TH), np.sin(TH)])
+    M, *_ = np.linalg.lstsq(A, rate, rcond=None)                    # 2x2 map from push direction to phase rates
+    s = np.linalg.svd(M, compute_uv=False)
+    free = 0.40 / 19.6
+    print(f"{os.path.basename(f)[5:16]:12s} sigma1 {s[0]/free:5.2f}x(1/lam*v_free)  sigma2/sigma1 {s[1]/s[0]:5.3f}  index {s[1]/s[0]/0.577:5.2f}  median |rate| {np.median(np.hypot(*rate.T))/free:5.2f}", flush=True)

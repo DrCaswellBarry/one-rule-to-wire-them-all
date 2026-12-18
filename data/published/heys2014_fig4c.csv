@@ -1,0 +1,10 @@
+distance_group_um,x_lo_um,x_hi_um,y,series,lower,upper,sem
+20 to 50,20,50,0.16704,grid_cells_raster_main,0.14241,0.19166,0.02462
+111 to 147,111,147,-0.00721,grid_cells_raster_main,-0.02347,0.00917,0.01632
+200 to 256,200,256,0.07685,grid_cells_raster_main,0.05889,0.09482,0.01796
+20 to 50,20,50,0.16691,grid_cells_vector_SI_S4B,0.14219,0.19164,0.02472
+111 to 147,111,147,-0.00706,grid_cells_vector_SI_S4B,-0.02323,0.00911,0.01617
+200 to 256,200,256,0.07677,grid_cells_vector_SI_S4B,0.05855,0.09480,0.01812
+20 to 50,20,50,0.07007,nongrid_cells_vector_SI_S4B,0.06059,0.07955,0.00948
+111 to 147,111,147,0.03123,nongrid_cells_vector_SI_S4B,0.02509,0.03717,0.00604
+200 to 256,200,256,0.02900,nongrid_cells_vector_SI_S4B,0.02286,0.03494,0.00604

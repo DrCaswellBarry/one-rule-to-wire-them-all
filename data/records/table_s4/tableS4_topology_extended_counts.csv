@@ -1,0 +1,46 @@
+network,set,fixed criteria,settings available (of 8),"(2, 1)","(1, 0)","more loops than the class pattern (tori b1>=3, rings b1>=2)","fewer loops than the class pattern (tori b1<=1, rings b1=0)",settings with more loops,settings with fewer loops
+bands 21,old,ring,8,0,8,0,0,,
+bands 22,old,ring,8,0,8,0,0,,
+bands 23,old,ring,8,0,8,0,0,,
+bands 24,old,ring,8,0,8,0,0,,
+bands 25,old,ring,8,0,8,0,0,,
+lattice 37,old,torus,8,8,0,0,0,,
+lattice 21,old,torus,8,8,0,0,0,,
+lattice 28,old,torus,8,8,0,0,0,,
+lattice 27,old,torus,8,3,0,5,0,Standard; 8 PCs; 10 PCs; 400 states; cut 0.2,
+lattice 43,new,torus,8,8,0,0,0,,
+lattice 35,old,torus,8,8,0,0,0,,
+lattice 39,old,torus,8,8,0,0,0,,
+lattice 33,old,torus,8,8,0,0,0,,
+lattice 22,old,torus,8,7,1,0,1,,cut 0.4
+lattice 57,new,torus,8,6,0,1,0,10 PCs,
+lattice 54,new,torus,8,6,0,1,0,10 PCs,
+lattice 26,old,torus,8,6,0,2,0,8 PCs; 10 PCs,
+lattice 34,old,torus,8,8,0,0,0,,
+lattice 32,old,torus,8,5,0,2,1,8 PCs; 10 PCs,400 states
+lattice 55,new,torus,8,8,0,0,0,,
+lattice 40,old,torus,8,6,0,2,0,8 PCs; 10 PCs,
+lattice 47,new,torus,8,8,0,0,0,,
+lattice 24,old,torus,8,8,0,0,0,,
+lattice 23,old,torus,8,1,0,2,5,8 PCs; 10 PCs,Standard; 400 states; cut 0.2; cut 0.3; cut 0.4
+lattice 46,new,torus,8,8,0,0,0,,
+lattice 59,new,torus,8,8,0,0,0,,
+lattice 53,new,torus,8,8,0,0,0,,
+lattice 42,new,torus,8,0,2,5,2,8 PCs; 10 PCs; cut 0.2; cut 0.3; cut 0.4,4 PCs; 400 states
+lattice 45,new,torus,8,1,0,6,1,8 PCs; 10 PCs; 400 states; cut 0.2; cut 0.3; cut 0.4,4 PCs
+lattice 58,new,torus,8,0,1,2,6,8 PCs; 10 PCs,Standard; 4 PCs; 400 states; cut 0.2; cut 0.3; cut 0.4
+lattice 51,new,between,8,8,0,0,0,,
+lattice 41,new,between,8,8,0,0,0,,
+lattice 29,old,between,8,0,0,1,6,8 PCs,Standard; 4 PCs; 400 states; cut 0.2; cut 0.3; cut 0.4
+lattice 44,new,between,8,0,0,2,6,8 PCs; 10 PCs,Standard; 4 PCs; 400 states; cut 0.2; cut 0.3; cut 0.4
+lattice 60,new,between,8,0,1,6,2,Standard; 8 PCs; 10 PCs; cut 0.2; cut 0.3; cut 0.4,4 PCs; 400 states
+lattice 25,old,between,8,8,0,0,0,,
+lattice 38,old,between,8,1,0,2,5,8 PCs; 10 PCs,Standard; 4 PCs; cut 0.2; cut 0.3; cut 0.4
+lattice 30,old,between,8,0,2,6,2,Standard; 8 PCs; 10 PCs; cut 0.2; cut 0.3; cut 0.4,4 PCs; 400 states
+lattice 56,new,between,8,0,0,2,2,8 PCs; 10 PCs,4 PCs; 400 states
+lattice 48,new,ring of lattices,8,0,0,8,0,Standard; 4 PCs; 8 PCs; 10 PCs; 400 states; cut 0.2; cut 0.3; cut 0.4,
+lattice 52,new,ring of lattices,8,1,0,4,0,4 PCs; 8 PCs; 10 PCs; 400 states,
+lattice 50,new,ring of lattices,8,0,8,0,0,,
+lattice 31,old,ring of lattices,8,0,8,0,0,,
+lattice 36,old,ring of lattices,8,0,1,7,0,Standard; 4 PCs; 8 PCs; 10 PCs; 400 states; cut 0.2; cut 0.3,
+lattice 49,new,ring of lattices,8,0,8,0,0,,

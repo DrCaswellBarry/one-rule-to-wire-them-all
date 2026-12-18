@@ -1,0 +1,279 @@
+{
+  "figure": "Gu et al. 2018, Cell 175:736-750, Figure S3J (supplemental figure bundled in the same PDF)",
+  "file": "Gu (2018) A Map-like Micro-Organization of Grid Cells in the.pdf",
+  "pdf_path": "Gu (2018) A Map-like Micro-Organization of Grid Cells in the.pdf",
+  "pdf_page_1based": 37,
+  "legend_pdf_page_1based": 38,
+  "journal_page": "Figure S3 (supplement; figure on PDF p.37, legend on PDF p.38)",
+  "panel": "J: pairwise phase versus physical distance of ALL module-2 cells (second smallest grid spacing in an animal), bin width 30 um; 1,536 cell pairs in 11 module-2 datasets of five mice (legend). Real = black, shuffle = grey, blue box = distances <= 120 um.",
+  "legend_verbatim_location": "Full legend text: PDF page 38, entry '(J)' of 'Figure S3'; the verified short quotations are in legend_quotes below (text layer exports the micro sign as 'm' and 'fi' as a ligature).",
+  "legend_quotes": [
+    {
+      "q": "1536 cell pairs in 11 module 2 datasets of five mice",
+      "pdf_page": 38,
+      "journal_page": "Figure S3 legend, panel J",
+      "what": "S3J: number of pairs and datasets (module 2); the legend of S3J begins 'Relationship of pairwise physical and phase distances of all module 2 cells'",
+      "verified_in_text_layer": true
+    },
+    {
+      "q": "module 2, which had the second smallest spacing in an animal",
+      "pdf_page": 38,
+      "journal_page": "Figure S3 legend, panel G",
+      "what": "definition of module 2 (second smallest grid spacing within an animal); no absolute spacing is given",
+      "verified_in_text_layer": true
+    },
+    {
+      "q": "Similar results were true for modules with larger spacings",
+      "pdf_page": 8,
+      "journal_page": "742",
+      "what": "main-text pointer to S3G-S3K as the module-2 counterpart of Fig 4E-H",
+      "verified_in_text_layer": true
+    },
+    {
+      "q": "no consistent relationship beyond 120 mm",
+      "pdf_page": 8,
+      "journal_page": "742",
+      "what": "text layer 'mm' = micrometre; cites Figures 4G and S3J together for the range beyond 120 um",
+      "verified_in_text_layer": true
+    },
+    {
+      "q": "Error bars: mean \u00b1 SEM",
+      "pdf_page": 38,
+      "journal_page": "Figure S3 legend, last line",
+      "what": "legend of the whole of Figure S3 (applies to S3J bars); also p-value rule (percent of shuffles) for H and J",
+      "verified_in_text_layer": true
+    },
+    {
+      "q": "716 cell pairs with small or large phase distances",
+      "pdf_page": 38,
+      "journal_page": "Figure S3 legend, panel K",
+      "what": "S3K (module 2, <120 um, 15-um bins, <20th / >80th percentile); note the legend's '308 pairs for each distance group' does not add to 716",
+      "verified_in_text_layer": true
+    },
+    {
+      "q": "was 1.51 on average (Figure S2V)",
+      "pdf_page": 5,
+      "journal_page": "739",
+      "what": "mean ratio of 2D grid spacing between successive modules, close to 1.42 in 2D real environments (Stensola 2012) - the only quantitative statement about module-2 versus module-1 spacing",
+      "verified_in_text_layer": true
+    }
+  ],
+  "method": "vector extraction with PyMuPDF page.get_drawings(); axes calibrated from the drawn tick strokes; data read from exact path vertices (no pixel digitisation)",
+  "calibration": {
+    "x_ticks_pt": [
+      344.924,
+      360.579,
+      376.235,
+      391.892,
+      407.547
+    ],
+    "x_ticks_um": [
+      0,
+      100,
+      200,
+      300,
+      400
+    ],
+    "y_ticks_pt": [
+      521.618,
+      540.626,
+      559.633
+    ],
+    "y_ticks_value": [
+      0.4,
+      0.35,
+      0.3
+    ],
+    "x_fit": {
+      "um_per_pt": 6.387366235784294,
+      "offset_um": -2203.1534101180314,
+      "max_abs_residual_um": 0.004502766986206552
+    },
+    "y_fit": {
+      "value_per_pt": -0.0026305395618757975,
+      "offset": 1.7721371632299636,
+      "max_abs_residual": 8.562954302293591e-07
+    },
+    "y_axis_extent_pt": [
+      503.249,
+      578.036
+    ],
+    "y_axis_extent_value": [
+      0.4483,
+      0.2516
+    ],
+    "tick_label_identification": "tick labels are outlined glyph paths (no text layer); values 0..400 and 0.30, 0.35, 0.40 read by eye from a 600-dpi render and confirmed by the overlay PNG; the 13 polyline vertices fall at 15 + 30k um to 0.01 um, which is an independent check on the x calibration; y has only three ticks (one residual degree of freedom)"
+  },
+  "series": {
+    "real": "black polyline: 13 vertices at the bin means; lower/upper = ends of the black caps of the vertical error bars (centred on the mean to <=0.003 pt except the last bin); legend: 'Error bars: mean +- SEM' (Figure S3 legend)",
+    "shuffle": "grey polyline: 13 vertices (plain line segments, not Bezier-simplified as in Fig 4G), checked against the 26 grey cap strokes (max deviation 0.001 pt); shuffle error bars have zero drawn length, so no lower/upper given"
+  },
+  "flagged_error_bars": [
+    {
+      "bin_um": 375,
+      "top_cap_minus_vertical_end_pt": -0.51,
+      "bottom_cap_minus_vertical_end_pt": 0.0,
+      "asymmetry_pt": -0.213
+    }
+  ],
+  "flagged_note": "the 375-um bar is the only one whose vertical stroke ends 0.51 pt below its upper cap (stroke clipped at the top of the y axis, y = 503.249 pt); the CSV carries the caps (upper = 0.4497) while the lower half-length gives SEM 0.0480 against (upper - lower)/2 = 0.0474 (1.2% apart, irrelevant to any fit: the bin has ~7 pairs)",
+  "x_bin_structure": "30-um bins, centres 15,45,...,375 um (13 bins; polyline vertices fall at 15.0+30k um to within 0.006 um); no bin beyond 390 um is drawn",
+  "highlight_box_um": [
+    3.29,
+    119.94
+  ],
+  "significance_stars": [
+    {
+      "n_stars": 2,
+      "centre_um": 24.6,
+      "centre_value": 0.3327,
+      "assigned_bin_um": 15,
+      "gap_to_error_bar_pt": 0.79,
+      "runner_up_bin_um": 75,
+      "runner_up_gap_pt": 5.05
+    },
+    {
+      "n_stars": 3,
+      "centre_um": 74.7,
+      "centre_value": 0.2793,
+      "assigned_bin_um": 45,
+      "gap_to_error_bar_pt": 2.15,
+      "runner_up_bin_um": 15,
+      "runner_up_gap_pt": 5.25
+    },
+    {
+      "n_stars": 2,
+      "centre_um": 101.6,
+      "centre_value": 0.3772,
+      "assigned_bin_um": 105,
+      "gap_to_error_bar_pt": 1.92,
+      "runner_up_bin_um": 75,
+      "runner_up_gap_pt": 3.86
+    },
+    {
+      "n_stars": 3,
+      "centre_um": 202.7,
+      "centre_value": 0.2917,
+      "assigned_bin_um": 195,
+      "gap_to_error_bar_pt": 2.09,
+      "runner_up_bin_um": 225,
+      "runner_up_gap_pt": 6.17
+    },
+    {
+      "n_stars": 3,
+      "centre_um": 286.9,
+      "centre_value": 0.4295,
+      "assigned_bin_um": 285,
+      "gap_to_error_bar_pt": 1.7,
+      "runner_up_bin_um": 375,
+      "runner_up_gap_pt": 8.49
+    },
+    {
+      "n_stars": 1,
+      "centre_um": 380.1,
+      "centre_value": 0.4583,
+      "assigned_bin_um": 375,
+      "gap_to_error_bar_pt": 1.81,
+      "runner_up_bin_um": 285,
+      "runner_up_gap_pt": 18.38
+    }
+  ],
+  "star_note": "stars (*p<=0.05, **p<=0.01, ***p<=0.001 vs the mean shuffled curve; legend p-values 'in (H) and (J)') are red glyph groups drawn beside the points; each group is assigned to the bin whose error bar is nearest in 2D; assignment is by proximity, not by any stored link (the runner-up bin and gap are listed)",
+  "estimated_digitisation_error": {
+    "x_um": "<= 0.05 um (path coordinates stored to 0.001 pt; 1 pt = 6.39 um)",
+    "y_value": "<= 3e-6 (0.001 pt rounding x 2.63e-3 per pt); calibration residual 8.6e-07",
+    "caveat": "error here is the extraction error only; it does not include figure-rendering choices by the authors (e.g. what the plotted error bar is)"
+  },
+  "module_identity_and_spacing": {
+    "module_2": "second smallest grid spacing in an animal (Fig S3G legend); module 1 = smallest (Fig 3B / 4G legend)",
+    "absolute_spacing_stated_by_gu": "none for module 1 or module 2 in the text or legends; the only quantitative statement is the mean ratio of 2D spacing between successive modules, 1.51 (Fig S2V; 1.42 in Stensola 2012)",
+    "spacing_inference_not_from_gu": "the spacing of each of the 29 phase-cluster datasets is plotted on the x axis of Fig S4J (0.50-1.7 m, already digitised); this file does not use it, gu_module2_fit.py infers a module-2 pool from it and says so"
+  },
+  "other_module_specific_curves": [
+    {
+      "panel": "Fig S3H",
+      "content": "pairwise phase versus physical distance (30-um bins) for the ten module-2 cells of one dataset (45 pairs, 4 bins <= 120 um)",
+      "digitised": false,
+      "why": "a single-dataset example, presumably a subset of S3J's 1,536 pairs; 4 bins with huge error bars"
+    },
+    {
+      "panel": "Fig S3K",
+      "content": "percentage of module-2 pairs with small (<20th) and large (>80th percentile) phase distance against distance <120 um, 15-um bins",
+      "digitised": false,
+      "why": "derived from the same pairs as S3J, short range only; not a mean phase distance, so not fittable with the Fig 4G machinery"
+    },
+    {
+      "panel": "Fig 4E / 4H",
+      "content": "module-1 only (nine-cell example; percentage small/large <10th / >90th percentile)",
+      "digitised": false,
+      "why": "module 1"
+    },
+    {
+      "panel": "Fig S4B-D",
+      "content": "phase clusters of 18 module-2 cells (example)",
+      "digitised": false,
+      "why": "not a distance curve"
+    },
+    {
+      "panel": "Fig 3E/F",
+      "content": "anatomical distances within and between modules 1 and 2",
+      "digitised": false,
+      "why": "physical distances only, no phase distance"
+    },
+    {
+      "panel": "module 3 or larger",
+      "content": "no phase-versus-physical-distance curve is shown for any other module",
+      "digitised": false,
+      "why": "not in the paper"
+    }
+  ],
+  "source_statistic_definitions": {
+    "citation": "Gu Y, et al. (2018) A Map-like Micro-Organization of Grid Cells in the Medial Entorhinal Cortex. Cell 175:736-750. doi:10.1016/j.cell.2018.08.066",
+    "same_statistic_as_fig4G": [
+      {
+        "q": "binned the elements of X using a bin width of 30 \u00b5m",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "30-um bins of physical distance; curve plotted against bin centres (15, 45, ... um)"
+      },
+      {
+        "q": "the mean and standard errors of each group were calculated",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "per-bin mean and standard error of Y"
+      },
+      {
+        "q": "Error bars: mean \u00b1 SEM",
+        "pdf_page": 8,
+        "journal_page": "742",
+        "what": "legend of Fig 4 (applies to 4G bars)"
+      },
+      {
+        "q": "randomly permuting the elements of Y with respect to X",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "shuffle: permute phase distances over pairs, pooled across FOVs"
+      },
+      {
+        "q": "generated 100 such shuffled (binned) curves and took their average",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "grey curve = mean of 100 shuffled binned curves"
+      },
+      {
+        "q": "further (in absolute value) from the value of the mean shuffled curve",
+        "pdf_page": 26,
+        "journal_page": "e10",
+        "what": "significance rule per bin (95% of shuffled curves)"
+      },
+      {
+        "q": "percentage of shuffled data points that are below",
+        "pdf_page": 8,
+        "journal_page": "742",
+        "what": "legend: p-values in (E),(G); *p<=0.05, **p<=0.01, ***p<=0.001"
+      }
+    ],
+    "note": "the S3J statistic is the Fig 4G statistic restricted to module-2 cells: binning, mean and SEM per 30-um bin, shuffle (100 permutations, mean curve) as listed above (STAR Methods e10)"
+  },
+  "script": "scripts/digitise_gu2018_figS3j.py"
+}

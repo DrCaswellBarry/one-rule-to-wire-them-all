@@ -1,0 +1,19 @@
+tableS4_topology_extended_summary.txt (make_tableS4_extended.py)
+Eight analysis settings: standard, 4 / 8 / 10 principal components, 400 states, cut 0.2 / 0.3 / 0.4 (push 0.2 and 0.6 are not counted).
+'extra loops' = more loops than the class pattern in a setting (b1 >= 3 for tori and 'between', b1 >= 2 for rings); 'fewer loops' = fewer (b1 <= 1, rings b1 = 0).
+Only networks with all eight settings are counted. 'current Table S4' = the 20 lattices of seeds 21-40 and the five relearned bands; new = lattices of seeds 41-60.
+
+torus, current Table S4 (seeds 21-40): 14 networks, 14 complete; (2, 1) in all 8 settings: 8/14 (57%, Wilson 95% 33-79%); extra loops in at least one setting: 5/14 (36%, 16-61%), 13 of 112 network-settings; those networks, settings with extra loops: lattice 27 5/8, lattice 26 2/8, lattice 32 2/8, lattice 40 2/8, lattice 23 2/8; fewer loops in at least one setting: 3/14
+torus, new (seeds 41-60): 11 networks, 11 complete; (2, 1) in all 8 settings: 6/11 (55%, Wilson 95% 28-79%); extra loops in at least one setting: 5/11 (45%, 21-72%), 15 of 88 network-settings; those networks, settings with extra loops: lattice 45 6/8, lattice 42 5/8, lattice 58 2/8, lattice 57 1/8, lattice 54 1/8; fewer loops in at least one setting: 3/11
+torus, pooled: 25 networks, 25 complete; (2, 1) in all 8 settings: 14/25 (56%, Wilson 95% 37-73%); extra loops in at least one setting: 10/25 (40%, 23-59%), 28 of 200 network-settings; those networks, settings with extra loops: lattice 45 6/8, lattice 27 5/8, lattice 42 5/8, lattice 26 2/8, lattice 32 2/8, lattice 40 2/8, lattice 23 2/8, lattice 58 2/8, lattice 57 1/8, lattice 54 1/8; fewer loops in at least one setting: 6/25
+
+between, current Table S4 (seeds 21-40): 4 networks, 4 complete; (2, 1) in all 8 settings: 1/4 (25%, Wilson 95% 5-70%); extra loops in at least one setting: 3/4 (75%, 30-95%), 9 of 32 network-settings; those networks, settings with extra loops: lattice 30 6/8, lattice 38 2/8, lattice 29 1/8; fewer loops in at least one setting: 3/4
+between, new (seeds 41-60): 5 networks, 5 complete; (2, 1) in all 8 settings: 2/5 (40%, Wilson 95% 12-77%); extra loops in at least one setting: 3/5 (60%, 23-88%), 10 of 40 network-settings; those networks, settings with extra loops: lattice 60 6/8, lattice 44 2/8, lattice 56 2/8; fewer loops in at least one setting: 3/5
+between, pooled: 9 networks, 9 complete; (2, 1) in all 8 settings: 3/9 (33%, Wilson 95% 12-65%); extra loops in at least one setting: 6/9 (67%, 35-88%), 19 of 72 network-settings; those networks, settings with extra loops: lattice 60 6/8, lattice 30 6/8, lattice 44 2/8, lattice 38 2/8, lattice 56 2/8, lattice 29 1/8; fewer loops in at least one setting: 6/9
+
+ring of lattices, current Table S4 (seeds 21-40): 2 networks, 2 complete; (1, 0) in all 8 settings: 1/2 (50%, Wilson 95% 9-91%); extra loops in at least one setting: 1/2 (50%, 9-91%), 7 of 16 network-settings; those networks, settings with extra loops: lattice 36 7/8; fewer loops in at least one setting: 0/2
+ring of lattices, new (seeds 41-60): 4 networks, 4 complete; (1, 0) in all 8 settings: 2/4 (50%, Wilson 95% 15-85%); extra loops in at least one setting: 2/4 (50%, 15-85%), 12 of 32 network-settings; those networks, settings with extra loops: lattice 48 8/8, lattice 52 4/8; fewer loops in at least one setting: 0/4
+ring of lattices, pooled: 6 networks, 6 complete; (1, 0) in all 8 settings: 3/6 (50%, Wilson 95% 19-81%); extra loops in at least one setting: 3/6 (50%, 19-81%), 19 of 48 network-settings; those networks, settings with extra loops: lattice 48 8/8, lattice 36 7/8, lattice 52 4/8; fewer loops in at least one setting: 0/6
+
+ring (bands), current Table S4 (relearned bands, seeds 21-25): 5 networks, 5 complete; (1, 0) in all 8 settings: 5/5 (100%, Wilson 95% 57-100%); extra loops in at least one setting: 0/5 (0%, 0-43%), 0 of 40 network-settings; fewer loops in at least one setting: 0/5
+

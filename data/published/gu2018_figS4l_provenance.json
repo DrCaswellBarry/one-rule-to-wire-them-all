@@ -1,0 +1,119 @@
+{
+  "figure": "Gu et al. 2018, Cell 175:736-750, Figure S4L (supplemental figure bundled in the same PDF)",
+  "file": "Gu (2018) A Map-like Micro-Organization of Grid Cells in the.pdf",
+  "pdf_path": "Gu (2018) A Map-like Micro-Organization of Grid Cells in the.pdf",
+  "pdf_page_1based": 39,
+  "panel": "S4L (legend on PDF p.40)",
+  "legend_text_summary": "comparison of spacings of phase clusters and pyramidal clusters; p = 9.8e-14, Kolmogorov-Smirnov test; *** bracket in the panel",
+  "method": "vector extraction: two stroked Bezier/line paths (purple = pyramidal, black = phase) sampled 24 points per cubic segment; axes from tick strokes",
+  "calibration": {
+    "x_ticks_pt": [
+      464.068,
+      471.039,
+      478.011,
+      484.982,
+      491.953,
+      498.925,
+      505.897,
+      512.868
+    ],
+    "x_ticks_um": [
+      -100,
+      0,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600
+    ],
+    "y_ticks_pt": [
+      378.324,
+      389.008,
+      399.692,
+      410.376,
+      421.061,
+      431.745,
+      442.429,
+      453.112,
+      463.796
+    ],
+    "y_ticks_value": [
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "x_fit": {
+      "um_per_pt": 14.34419411538666,
+      "offset": -6756.677874548404,
+      "max_abs_residual": 0.008504877584528003
+    },
+    "y_fit": {
+      "per_pt": -0.09359751447675295,
+      "offset": 43.41020412825434,
+      "max_abs_residual": 6.220537935064385e-05
+    },
+    "tick_labels": "x labels -? : only 0,200,400,600 are labelled, ticks every 100 um with the first tick at -100 um; y labels 0..8 (x1e-3) read from a 600-dpi render"
+  },
+  "curve_summaries": {
+    "pyramidal_patch_spacing_density": {
+      "mode_um": 274.4873008612258,
+      "peak_value_x1e3": 6.800002500168354,
+      "x_start_um": 114.79345081063548,
+      "x_end_um": 500.40835817856623,
+      "area_under_curve": 0.9988869085464879,
+      "density_mean_um": 295.30613606326887,
+      "n_vertices_sampled": 193
+    },
+    "phase_cluster_spacing_density": {
+      "mode_um": 98.12567935258267,
+      "peak_value_x1e3": 7.092400472716015,
+      "x_start_um": -39.99453426647051,
+      "x_end_um": 387.31913100091606,
+      "area_under_curve": 0.9997067194448723,
+      "density_mean_um": 122.85880554079061,
+      "n_vertices_sampled": 181
+    }
+  },
+  "definition_of_plotted_quantities": "'individual distances from the six vertices to the origin' (PDF p.27, e11), i.e. not their mean (S4J plots the mean)",
+  "estimated_digitisation_error": {
+    "x_um": "<= 0.1 um from path coordinates (0.01 pt = 0.14 um); curve sampling adds <0.05 um",
+    "y_value_x1e3": "<= 0.002 (0.01 pt = 0.0009 of a unit)",
+    "caveat": "the plotted curves are smoothed kernel densities (MATLAB ksdensity-style), not histograms; curve tails extend below 0 um for the phase curve"
+  },
+  "source_statistic_definitions": {
+    "figS4J_S4L": [
+      {
+        "q": "Each dot represents one module (n = 29)",
+        "pdf_page": 40,
+        "journal_page": "Figure S4 legend",
+        "what": "S4J: one dot per module; red dashed = best-fit line; p = 3.4e-5"
+      },
+      {
+        "q": "mean distance from these six vertices to the origin",
+        "pdf_page": 27,
+        "journal_page": "e11",
+        "what": "S4J y: spacing of phase clusters (six autocorrelogram maxima nearest the origin of the phase-cluster autocorrelogram)"
+      },
+      {
+        "q": "individual distances from the six vertices to the origin",
+        "pdf_page": 27,
+        "journal_page": "e11",
+        "what": "S4L: individual (not mean) vertex distances"
+      },
+      {
+        "q": "spacing of this lattice and the angle of the best fit slices",
+        "pdf_page": 25,
+        "journal_page": "e9",
+        "what": "S4J x: spacing of the best-fit (spatial-tuning) lattice of the module, from the slice fits"
+      }
+    ]
+  },
+  "script": "scripts/digitise_gu2018_figS4jl.py"
+}

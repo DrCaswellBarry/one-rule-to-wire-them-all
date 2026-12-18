@@ -1,0 +1,544 @@
+{
+ "criteria": "PRESPECIFIED_CRITERIA_L60.md",
+ "bands": [
+  {
+   "seed": 30,
+   "q": 0.00046,
+   "coherence": 0.885,
+   "push_ratio": 0.0006,
+   "drag_gain": 0.9005,
+   "drag_gain_Wbar": 0.9024,
+   "rest_occupancy": 0.792,
+   "rest_occupancy_Wbar": 1.0,
+   "classes": {
+    "bands": 400
+   },
+   "outcome": "intermediate"
+  },
+  {
+   "seed": 37,
+   "q": 0.0008,
+   "coherence": 0.889,
+   "push_ratio": 0.0195,
+   "drag_gain": 0.9005,
+   "drag_gain_Wbar": 0.9039,
+   "rest_occupancy": 1.0,
+   "rest_occupancy_Wbar": 1.0,
+   "classes": {
+    "bands": 397,
+    "none": 3
+   },
+   "outcome": "ring"
+  },
+  {
+   "seed": 33,
+   "q": 0.00058,
+   "coherence": 0.888,
+   "push_ratio": 0.0067,
+   "drag_gain": 0.9008,
+   "drag_gain_Wbar": 0.9023,
+   "rest_occupancy": 1.0,
+   "rest_occupancy_Wbar": 1.0,
+   "classes": {
+    "bands": 400
+   },
+   "outcome": "ring"
+  },
+  {
+   "seed": 36,
+   "q": 0.00224,
+   "coherence": 0.889,
+   "push_ratio": 0.0205,
+   "drag_gain": 0.9012,
+   "drag_gain_Wbar": 0.9032,
+   "rest_occupancy": 1.0,
+   "rest_occupancy_Wbar": 1.0,
+   "classes": {
+    "bands": 397,
+    "none": 3
+   },
+   "outcome": "ring"
+  },
+  {
+   "seed": 39,
+   "q": 0.00039,
+   "coherence": 0.884,
+   "push_ratio": 0.0199,
+   "drag_gain": 0.8999,
+   "drag_gain_Wbar": 0.9021,
+   "rest_occupancy": 1.0,
+   "rest_occupancy_Wbar": 1.0,
+   "classes": {
+    "bands": 395,
+    "none": 5
+   },
+   "outcome": "ring"
+  }
+ ],
+ "honeycombs": [
+  {
+   "seed": 25,
+   "q": 0.00109,
+   "orientation": 6.33,
+   "travel_from_line": 6.15,
+   "travel_from_line_median": 5.09,
+   "drive_T": 6000.0,
+   "weaker_gain": 0.7923,
+   "coverage": 0.84,
+   "input_coverage": 1.0,
+   "coverage_rel": 0.84,
+   "betti_driven": [
+    1,
+    8,
+    1
+   ],
+   "input_betti": [
+    1,
+    0,
+    1
+   ],
+   "following_fraction": 0.561,
+   "weaker_gain_Wbar": 0.997,
+   "coverage_Wbar": 0.674,
+   "coverage_rel_Wbar": 0.674,
+   "outcome": "intermediate",
+   "input_overlap": 0.84,
+   "outcome_by_overlap": "intermediate",
+   "readings_agree": true,
+   "q_predicts_correctly": false,
+   "rest_occupancy": 0.298,
+   "rest_occupancy_Wbar": 1.033,
+   "push_ratio": 0.0656
+  },
+  {
+   "seed": 29,
+   "q": 0.0025,
+   "orientation": -25.81,
+   "travel_from_line": 9.52,
+   "travel_from_line_median": 11.24,
+   "drive_T": 6000.0,
+   "weaker_gain": 0.9939,
+   "coverage": 0.924,
+   "input_coverage": 1.0,
+   "coverage_rel": 0.924,
+   "betti_driven": [
+    1,
+    2,
+    1
+   ],
+   "input_betti": [
+    1,
+    0,
+    1
+   ],
+   "following_fraction": 0.787,
+   "weaker_gain_Wbar": 0.9858,
+   "coverage_Wbar": 1.0,
+   "coverage_rel_Wbar": 1.0,
+   "outcome": "torus",
+   "input_overlap": 0.924,
+   "outcome_by_overlap": "torus",
+   "readings_agree": true,
+   "q_predicts_correctly": true,
+   "rest_occupancy": 0.17,
+   "rest_occupancy_Wbar": 0.998,
+   "push_ratio": 0.1036
+  },
+  {
+   "seed": 30,
+   "q": 0.02087,
+   "orientation": -18.01,
+   "travel_from_line": 0.2,
+   "travel_from_line_median": 0.94,
+   "drive_T": 6000.0,
+   "weaker_gain": 0.3733,
+   "coverage": 0.41,
+   "input_coverage": 1.0,
+   "coverage_rel": 0.41,
+   "betti_driven": [
+    1,
+    1,
+    0
+   ],
+   "input_betti": [
+    1,
+    0,
+    1
+   ],
+   "following_fraction": 0.696,
+   "weaker_gain_Wbar": 0.9961,
+   "coverage_Wbar": 1.0,
+   "coverage_rel_Wbar": 1.0,
+   "outcome": "ring of honeycombs",
+   "input_overlap": 0.41,
+   "outcome_by_overlap": "ring of honeycombs",
+   "readings_agree": true,
+   "q_predicts_correctly": true,
+   "rest_occupancy": 0.166,
+   "rest_occupancy_Wbar": 0.963,
+   "push_ratio": 0.1405
+  },
+  {
+   "seed": 31,
+   "q": 0.00361,
+   "orientation": -23.95,
+   "travel_from_line": 9.35,
+   "travel_from_line_median": 9.05,
+   "drive_T": 6000.0,
+   "weaker_gain": 0.996,
+   "coverage": 0.868,
+   "input_coverage": 1.0,
+   "coverage_rel": 0.868,
+   "betti_driven": [
+    1,
+    2,
+    1
+   ],
+   "input_betti": [
+    1,
+    0,
+    1
+   ],
+   "following_fraction": 0.984,
+   "weaker_gain_Wbar": 0.9859,
+   "coverage_Wbar": 0.667,
+   "coverage_rel_Wbar": 0.667,
+   "outcome": "torus",
+   "input_overlap": 0.868,
+   "outcome_by_overlap": "torus",
+   "readings_agree": true,
+   "q_predicts_correctly": true,
+   "rest_occupancy": 0.173,
+   "rest_occupancy_Wbar": 1.015,
+   "push_ratio": 0.1153
+  },
+  {
+   "seed": 36,
+   "q": 0.00193,
+   "orientation": 14.16,
+   "travel_from_line": 1.92,
+   "travel_from_line_median": 1.17,
+   "drive_T": 6000.0,
+   "weaker_gain": 0.9986,
+   "coverage": 0.792,
+   "input_coverage": 0.778,
+   "coverage_rel": 1.018,
+   "betti_driven": [
+    1,
+    2,
+    1
+   ],
+   "input_betti": [
+    1,
+    0,
+    1
+   ],
+   "following_fraction": 1.0,
+   "weaker_gain_Wbar": 0.9971,
+   "coverage_Wbar": 0.847,
+   "coverage_rel_Wbar": 1.089,
+   "outcome": "torus",
+   "input_overlap": 0.83,
+   "outcome_by_overlap": "torus",
+   "readings_agree": true,
+   "q_predicts_correctly": true,
+   "rest_occupancy": 0.152,
+   "rest_occupancy_Wbar": 1.015,
+   "push_ratio": 0.071
+  },
+  {
+   "seed": 38,
+   "q": 0.0118,
+   "orientation": 12.94,
+   "travel_from_line": 0.39,
+   "travel_from_line_median": 0.57,
+   "drive_T": 6000.0,
+   "weaker_gain": -0.8685,
+   "coverage": 0.458,
+   "input_coverage": 1.0,
+   "coverage_rel": 0.458,
+   "betti_driven": [
+    1,
+    1,
+    0
+   ],
+   "input_betti": [
+    1,
+    2,
+    1
+   ],
+   "following_fraction": 0.29,
+   "weaker_gain_Wbar": 0.9971,
+   "coverage_Wbar": 1.0,
+   "coverage_rel_Wbar": 1.0,
+   "outcome": "ring of honeycombs",
+   "input_overlap": 0.458,
+   "outcome_by_overlap": "ring of honeycombs",
+   "readings_agree": true,
+   "q_predicts_correctly": true,
+   "rest_occupancy": 0.166,
+   "rest_occupancy_Wbar": 1.002,
+   "push_ratio": 0.0626
+  }
+ ],
+ "summary_honeycombs": {
+  "n_tested": 6,
+  "torus": {
+   "k": 3,
+   "wilson": [
+    0.188,
+    0.812
+   ]
+  },
+  "ring of honeycombs": {
+   "k": 2,
+   "wilson": [
+    0.097,
+    0.7
+   ]
+  },
+  "intermediate": {
+   "k": 1,
+   "wilson": [
+    0.03,
+    0.564
+   ]
+  }
+ },
+ "summary_bands": {
+  "n_tested": 5,
+  "ring": {
+   "k": 4,
+   "wilson": [
+    0.376,
+    0.964
+   ]
+  },
+  "pinned": {
+   "k": 0,
+   "wilson": [
+    0.0,
+    0.434
+   ]
+  },
+  "intermediate": {
+   "k": 1,
+   "wilson": [
+    0.036,
+    0.624
+   ]
+  }
+ },
+ "q_threshold_prediction": {
+  "correct": 5,
+  "n": 6
+ },
+ "W_vs_Wbar_drive": {
+  "n": 6,
+  "median_diff": -0.1016,
+  "ci95": [
+   -1.2442,
+   0.0091
+  ],
+  "wilcoxon_p": 0.4375
+ },
+ "W_vs_Wbar_drag_bands": {
+  "n": 5,
+  "median_diff": -0.002,
+  "ci95": [
+   -0.0034,
+   -0.0015
+  ],
+  "wilcoxon_p": 0.0625
+ },
+ "q_honeycombs": {
+  "n": 6,
+  "median": 0.00305,
+  "min": 0.00109,
+  "max": 0.02087
+ },
+ "q_bands": {
+  "n": 5,
+  "median": 0.00058,
+  "min": 0.00039,
+  "max": 0.00224
+ },
+ "text_numbers": {
+  "bands_q_median_min_max_n": [
+   0.0006,
+   0.0004,
+   0.0022,
+   5
+  ],
+  "bands_ring_k_n_wilson": [
+   4,
+   5,
+   [
+    0.376,
+    0.964
+   ]
+  ],
+  "bands_occ_W": [
+   1.0,
+   0.792,
+   1.0,
+   5
+  ],
+  "bands_occ_Wbar": [
+   1.0,
+   1.0,
+   1.0,
+   5
+  ],
+  "bands_drag_W": [
+   0.9005,
+   0.8999,
+   0.9012,
+   5
+  ],
+  "bands_drag_Wbar": [
+   0.9024,
+   0.9021,
+   0.9039,
+   5
+  ],
+  "bands_push_ratio": [
+   0.0195,
+   0.0006,
+   0.0205,
+   5
+  ],
+  "bands_not_ring": [
+   [
+    30,
+    "intermediate",
+    0.00046,
+    0.885
+   ]
+  ],
+  "hex_torus_k_n_wilson": [
+   3,
+   6,
+   [
+    0.188,
+    0.812
+   ]
+  ],
+  "hex_not_torus": [
+   [
+    25,
+    "intermediate",
+    0.00109,
+    0.7923,
+    0.84,
+    6.33
+   ],
+   [
+    30,
+    "ring of honeycombs",
+    0.02087,
+    0.3733,
+    0.41,
+    -18.01
+   ],
+   [
+    38,
+    "ring of honeycombs",
+    0.0118,
+    -0.8685,
+    0.458,
+    12.94
+   ]
+  ],
+  "tori_q": [
+   0.0025,
+   0.0019,
+   0.0036,
+   3
+  ],
+  "tori_weaker_gain_W": [
+   0.996,
+   0.9939,
+   0.9986,
+   3
+  ],
+  "tori_weaker_gain_Wbar": [
+   0.9859,
+   0.9858,
+   0.9971,
+   3
+  ],
+  "tori_coverage_rel": [
+   0.924,
+   0.868,
+   1.018,
+   3
+  ],
+  "tori_input_coverage": [
+   1.0,
+   0.778,
+   1.0,
+   3
+  ],
+  "tori_rest_occ_W": [
+   0.17,
+   0.152,
+   0.173,
+   3
+  ],
+  "tori_rest_occ_Wbar": [
+   1.015,
+   0.998,
+   1.015,
+   3
+  ],
+  "tori_push_ratio": [
+   0.1036,
+   0.071,
+   0.1153,
+   3
+  ],
+  "q_threshold_correct": {
+   "correct": 5,
+   "n": 6
+  },
+  "hex_bias_to_k1_folded": [
+   [
+    0.06,
+    38,
+    0.0118,
+    "ring of honeycombs"
+   ],
+   [
+    1.16,
+    36,
+    0.00193,
+    "torus"
+   ],
+   [
+    6.67,
+    25,
+    0.00109,
+    "intermediate"
+   ],
+   [
+    21.19,
+    29,
+    0.0025,
+    "torus"
+   ],
+   [
+    23.05,
+    31,
+    0.00361,
+    "torus"
+   ],
+   [
+    28.99,
+    30,
+    0.02087,
+    "ring of honeycombs"
+   ]
+  ]
+ }
+}

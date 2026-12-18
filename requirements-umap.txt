@@ -1,0 +1,7 @@
+# Second environment, used only for analysis/fig2_analysis.py (the UMAP embeddings of Figures 2B and 4A). Python 3.13.12.
+# The versions are those reported in the Key Resources table of the paper.
+numpy==2.5.4
+scipy==1.18.1
+ripser==0.6.15
+scikit-learn==1.9.1
+umap-learn==0.5.12
