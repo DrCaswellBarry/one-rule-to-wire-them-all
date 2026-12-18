@@ -5,7 +5,7 @@ copy made for deposit; it holds only what the paper needs.
 
 Licence: to be chosen by the author.
 
-Deposits: code, 10.5281/zenodo.25379232; large data files and learned weights, 10.5281/zenodo.25379234.
+Deposits (UCL Research Data Repository): code, 10.5522/04/35400418; large data files and learned weights, 10.5522/04/35400421.
 
 Contact: Caswell Barry (caswell.barry@ucl.ac.uk).
 
